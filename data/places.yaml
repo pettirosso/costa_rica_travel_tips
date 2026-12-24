@@ -1,0 +1,4368 @@
+# Costa Rica Travel Tips – alle Orte
+# ------------------------------------------------------------
+# Jeder Ort beginnt mit "- id:". Zum Hinzufügen einfach einen
+# bestehenden Eintrag kopieren und anpassen. Erlaubte Werte:
+#   categories: explore, food, cafe, nightlife, shopping, tours
+#   from_home:  walk, city, daytrip, country   (Entfernung ab Vanessas Wohnung)
+#   landscape:  beach, volcano, mountains, waterfall, forest, lake_river, park, city
+#   activities: hiking, swimming, wildlife, hot_springs, boat, snorkel_surf, culture, play
+#   effort:     easy, moderate, hard
+#   kids:       great, good, limited, no     (no = wird "mit Kindern" ausgeblendet)
+#   price:      type: food (level 1 bis 10 €, 2 10–20 €, 3 20–30 €, 4 über 30 €)
+#               type: entry (level 0 kostenlos, 1 bis 15 €, 2 15–40 €, 3 über 40 €)
+#   indoor:     yes, partly, no
+#   closed:     mon, tue, wed, thu, fri, sat, sun
+#   lat / lng:  aus Google Maps kopieren (Rechtsklick auf den Ort → Koordinaten)
+#   en / de:    Texte auf Englisch / Deutsch (fehlt de, wird en angezeigt)
+# Nach dem Speichern prüft GitHub die Datei automatisch (Reiter "Actions").
+# ------------------------------------------------------------
+- id: museo-dr-rafael-angel-calderon-guardia
+  name: Museo Dr. Rafael Ángel Calderón Guardia
+  categories:
+  - explore
+  lat: 9.93737
+  lng: -84.06541
+  from_home: walk
+  walk_time: 6 min
+  drive_time:
+  distance: 450 m
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+Calderon+Guardia+San+Jose&query_place_id=ChIJ58WrwX3joI8R7bnwshm5Z2s
+  en:
+    text: The former home of President Calderón Guardia (1940–44), now a small museum about his life and social reforms, plus
+      rotating art exhibitions. Open Monday to Saturday, closed on Sundays.
+    price: Free entry.
+    kids: Not much for kids – a small history museum, but quick, free and right around the corner.
+  de:
+    text:
+    price:
+    kids:
+  note: Mo–Sa geöffnet
+- id: parque-francia
+  name: Parque Francia
+  categories:
+  - explore
+  lat: 9.9349
+  lng: -84.062
+  from_home: walk
+  walk_time: 4 min
+  drive_time:
+  distance: 300 m
+  landscape:
+  - city
+  - park
+  activities:
+  - play
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Francia+Barrio+Escalante+San+Jose
+  en:
+    text: A small, leafy neighborhood park in the heart of Barrio Escalante, surrounded by cafés and restaurants. A pleasant
+      spot for a short break.
+    price:
+    kids: Good for a quick run-around and fresh air close to home.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: centro-cultural-de-espana
+  name: Centro Cultural de España
+  categories:
+  - explore
+  lat: 9.93726
+  lng: -84.0645
+  from_home: walk
+  walk_time: 5 min
+  drive_time:
+  distance: 400 m
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Centro+Cultural+de+Espana+Costa+Rica&query_place_id=ChIJjc0A4H3joI8Rxd5qPEGh2hQ
+  en:
+    text: The Spanish cultural center on Calle 31 in Escalante, hosting art exhibitions, concerts, film screenings, talks
+      and workshops. It's a lively meeting point for the local art scene and takes part in the Art City Tour. Open Monday
+      to Saturday, closed on Sundays.
+    price: Exhibitions are usually free; some concerts and workshops are paid.
+    kids: 'Check the program: there are regular family and children''s activities.'
+  de:
+    text:
+    price:
+    kids:
+  note: Konzerte/Workshops teils kostenpflichtig
+- id: antigua-aduana
+  name: Antigua Aduana
+  categories:
+  - explore
+  lat: 9.93556
+  lng: -84.067
+  from_home: walk
+  walk_time: 6 min
+  drive_time:
+  distance: 450 m
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Antigua+Aduana+San+Jose&query_place_id=ChIJUQW293zjoI8RHZf9ZAmNQ1w
+  en:
+    text: The old customs warehouse from the late 19th century, an impressive brick building now run by the Ministry of Culture
+      as an event venue. It regularly hosts fairs and festivals, such as chocolate and ice cream fairs, markets and concerts,
+      and has an annex called Casa del Cuño.
+    price: Depends on the event; many fairs are free or charge a small fee.
+    kids: Great when there's a family-friendly fair on; otherwise there's not much to see.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur bei Veranstaltungen interessant – evtl. Hinweis „Programm prüfen“
+- id: centro-nacional-de-la-cultura-cenac
+  name: Centro Nacional de la Cultura (CENAC)
+  categories:
+  - explore
+  lat: 9.93583
+  lng: -84.07325
+  from_home: walk
+  walk_time: 15–20 min
+  drive_time:
+  distance: 1.5 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Centro+Nacional+de+la+Cultura+CENAC+San+Jose
+  en:
+    text: A former 19th-century national liquor factory, now home to the Ministry of Culture, theaters and galleries. Its
+      open courtyards and historic architecture make it a calm oasis in the city.
+    price: Free to walk around the courtyards.
+    kids: The quiet courtyards are a safe place for little ones to roam.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: museo-de-arte-y-diseno-contemporaneo-mad
+  name: Museo de Arte y Diseño Contemporáneo (MADC)
+  categories:
+  - explore
+  lat: 9.93567
+  lng: -84.07209
+  from_home: walk
+  walk_time: 15–20 min
+  drive_time:
+  distance: 1.1 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed:
+  - sun
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+de+Arte+y+Diseno+Contemporaneo+San+Jose
+  en:
+    text: Costa Rica's leading museum for contemporary art and design from Central America, located inside the CENAC. Exhibitions
+      change regularly. Closed on Sundays and Mondays.
+    price: Approx. €3.50 per adult; free under 6.
+    kids: Mostly for adults; depends on the current exhibition.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: museo-nacional-de-costa-rica
+  name: Museo Nacional de Costa Rica
+  categories:
+  - explore
+  lat: 9.93283
+  lng: -84.07174
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1 km
+  landscape:
+  - city
+  activities:
+  - culture
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: partly
+  closed:
+  - mon
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+Nacional+de+Costa+Rica
+  en:
+    text: Housed in the Bellavista fortress, which still shows bullet marks from the 1948 civil war, the museum covers natural
+      history, pre-Columbian cultures and national history. It also has pre-Columbian stone spheres and city views from the
+      towers. Closed on Mondays.
+    price: Approx. €10 per foreign adult; free under 12.
+    kids: 'Very kid-friendly: the butterfly garden at the entrance is a highlight.'
+  de:
+    text:
+    price:
+    kids:
+  note: Schmetterlingsgarten
+- id: parque-nacional
+  name: Parque Nacional
+  categories:
+  - explore
+  lat: 9.93461
+  lng: -84.0708
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1 km
+  landscape:
+  - city
+  - park
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+San+Jose+Costa+Rica
+  en:
+    text: A central green park with the National Monument commemorating the 1856 victory over William Walker's filibusters.
+      The Legislative Assembly and the National Library are nearby.
+    price:
+    kids: Paths and lawns for a stroll with a stroller; little play equipment.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: plaza-de-la-democracia
+  name: Plaza de la Democracia
+  categories:
+  - explore
+  - shopping
+  lat: 9.93286
+  lng: -84.07223
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.1 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Democracia+San+Jose
+  en:
+    text: A large open plaza with terraced steps between the National Museum and the Legislative Assembly. Handicraft stalls
+      along the edge sell souvenirs.
+    price:
+    kids: Open space with steps to climb; easy to combine with the National Museum and the Jade Museum.
+  de:
+    text:
+    price:
+    kids:
+  note: Kunsthandwerksstände
+- id: museo-del-jade
+  name: Museo del Jade
+  categories:
+  - explore
+  lat: 9.93313
+  lng: -84.07281
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.2 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+del+Jade+San+Jose+Costa+Rica
+  en:
+    text: A modern museum with one of the largest collections of pre-Columbian jade in the Americas, plus ceramics and stone
+      work. Bright, spacious building on the Plaza de la Democracia.
+    price: Approx. €14 per adult; approx. €2 for kids 6–12; free under 6.
+    kids: Stroller-accessible; works best as a short visit with older kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: castillo-azul-museo-de-la-democracia
+  name: 'Castillo Azul: Museo de la Democracia'
+  categories:
+  - explore
+  lat: 9.93353
+  lng: -84.07117
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.2 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: 'no'
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Castillo+Azul+Museo+de+la+Democracia+San+Jose
+  en:
+    text: A striking blue historic mansion, once a presidential residence, now part of the Legislative Assembly and a museum
+      on Costa Rican democracy.
+    price: Guided visits are usually free.
+    kids: Not really kid-friendly – a museum about politics; the blue "castle" is fun to look at from outside.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: campus-ucr
+  name: Campus UCR
+  categories:
+  - explore
+  lat: 9.93638
+  lng: -84.05083
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.7 km
+  landscape:
+  - city
+  - park
+  activities:
+  - wildlife
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Universidad+de+Costa+Rica+Campus+Rodrigo+Facio
+  en:
+    text: The main campus of the country's largest university, with large green lawns, old trees (with sloths!) and a lively
+      student atmosphere. There is also an insect museum. Cafés and student life around San Pedro.
+    price:
+    kids: Lots of space to run and picnic, and kids love spotting the sloths.
+  de:
+    text:
+    price:
+    kids:
+  note: Faultiere
+- id: teatro-nacional-de-costa-rica
+  name: Teatro Nacional de Costa Rica
+  categories:
+  - explore
+  - cafe
+  lat: 9.93316
+  lng: -84.07697
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.7 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Teatro+Nacional+de+Costa+Rica
+  en:
+    text: The country's grandest building, opened in 1897, with marble staircases, gold leaf and famous ceiling paintings.
+      Guided tours run during the day, and the café is a lovely stop.
+    price: Visit approx. €6–7 per adult; free under 12. Performances are priced separately.
+    kids: A short visit or a treat at the café works; check for family performances.
+  de:
+    text:
+    price:
+    kids:
+  note: Café im Theater; Ruhetag unklar – vorher prüfen
+- id: museo-del-oro-precolombino
+  name: Museo del Oro Precolombino
+  categories:
+  - explore
+  lat: 9.9335
+  lng: -84.07668
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.7 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+del+Oro+Precolombino+San+Jose
+  en:
+    text: An underground museum beneath the Plaza de la Cultura, run by the Central Bank, showing a large collection of pre-Columbian
+      gold objects. The same complex has a coin museum. Open daily.
+    price: Approx. €18 per foreign adult; free under 12.
+    kids: The shiny gold animals fascinate kids; keep the visit short.
+  de:
+    text:
+    price:
+    kids:
+  note: ca. 18 € (₡9.795), täglich geöffnet
+- id: chieton-moren
+  name: Chietón Morén
+  categories:
+  - explore
+  - shopping
+  lat: 9.92912
+  lng: -84.07869
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.2 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/place/Chiet%C3%B3n+Mor%C3%A9n+Museo+y+Mercadito+de+Artesan%C3%ADas/@9.9318008,-84.0902506,15z/data=!4m10!1m3!11m2!2sxx0uNHn-Z7sVhdW57gRoyMbps1gESg!3e3!3m5!1s0x8fa0e367c0862de9:0xd3c917cd561f37fa!8m2!3d9.9318008!4d-84.0711962!16s%2Fg%2F1vm_yyx8
+  en:
+    text: A fair-trade shop and small museum dedicated to Costa Rica's Indigenous peoples, just south of the National Museum.
+      Every piece – masks, textiles, carvings, jewelry – is handmade and labeled with the artisan's name and community.
+    price: Free entry.
+    kids: Colorful masks and handmade animal figures interest kids. Combine with the National Museum.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: arteria
+  name: Arteria
+  categories:
+  - shopping
+  lat: 9.93423
+  lng: -84.07232
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.1 km
+  landscape:
+  - city
+  activities: []
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - sat
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/place/Arteria/@9.9374519,-84.0825589,15z/data=!4m10!1m3!11m2!2sxx0uNHn-Z7sVhdW57gRoyMbps1gESg!3e3!3m5!1s0x8fa0e36376323705:0x98cd64c10bca82dc!8m2!3d9.9341858!4d-84.0721981!16s%2Fg%2F11c582kl6f
+  en:
+    text: A design shop selling original Costa Rican gifts, prints and T-shirts with witty local designs (many of the jokes
+      are in Spanish). It has a different style from the usual souvenir shops. Open on weekdays only.
+    price:
+    kids: Not a kids' destination – a quick shopping stop.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: mercado-municipal-de-artesanias
+  name: Mercado Municipal de Artesanías
+  categories:
+  - shopping
+  lat: 9.9369
+  lng: -84.0757
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.7 km
+  landscape:
+  - city
+  activities: []
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/place/Municipal+Crafts+Market/@9.93096,-84.1127695,15z/data=!4m10!1m3!11m2!2sxx0uNHn-Z7sVhdW57gRoyMbps1gESg!3e3!3m5!1s0x8fa0e3647b8a8367:0xe456850c67b42dde!8m2!3d9.9311122!4d-84.0764413!16s%2Fg%2F1tctgnx0
+  en:
+    text: A large crafts market opposite the Parque de las Garantías Sociales, with dozens of stalls selling souvenirs, paintings,
+      wood carvings and hammocks. Open every day, including holidays. Haggling is normal, and some vendors can be pushy.
+    price:
+    kids: Kids like the wooden toys and animals, but it can get hectic.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: pura-vida-souvenir
+  name: Pura Vida Souvenir
+  categories:
+  - shopping
+  lat: 9.93386
+  lng: -84.07797
+  from_home: walk
+  walk_time: 25 min
+  drive_time:
+  distance: 1.8 km
+  landscape:
+  - city
+  activities: []
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/place/Pura+Vida+Souvenir+San+Jos%C3%A9/@9.9374519,-84.0825589,15z/data=!4m10!1m3!11m2!2sxx0uNHn-Z7sVhdW57gRoyMbps1gESg!3e3!3m5!1s0x8fa0e30029f25f45:0x9d6204e7779f9ad1!8m2!3d9.9338629!4d-84.07797!16s%2Fg%2F11y8p952h3
+  en:
+    text: A souvenir shop in downtown San José, close to the Teatro Nacional and the Gold Museum. You'll find classic Costa
+      Rica souvenirs such as T-shirts, magnets and crafts.
+    price:
+    kids: Not a kids' destination – a quick shopping stop.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: skate-world
+  name: Skate World
+  categories:
+  - explore
+  lat: 9.9455
+  lng: -84.056
+  from_home: walk
+  walk_time: 10 min
+  drive_time: 5 min
+  distance: 700 m
+  landscape:
+  - city
+  activities:
+  - play
+  effort: moderate
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Skate+World+Centro+Comercial+Guadalupe+San+Jos%C3%A9
+  en:
+    text: A roller-skating rink just north of Escalante, with a snack bar and music, sometimes with a live DJ. Open daily
+      from 10 am to 10 pm.
+    price: Cheap entry including skate rental
+    kids: Very kid-friendly
+  de:
+    text:
+    price:
+    kids:
+  note: Ab ca. 3 Jahren
+- id: mercado-central
+  name: Mercado Central
+  categories:
+  - explore
+  - food
+  - shopping
+  lat: 9.93474
+  lng: -84.08201
+  from_home: city
+  walk_time:
+  drive_time: 10 min
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Mercado+Central+San+Jose+Costa+Rica
+  en:
+    text: San José's historic central market since 1880, a maze of stalls with fruit, spices, crafts and small "sodas" serving
+      local food. Famous for its traditional ice cream.
+    price:
+    kids: Busy and narrow – a carrier works better than a stroller; the ice cream at Lolo Mora's is a hit.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: museo-de-los-ninos
+  name: Museo de los Niños
+  categories:
+  - explore
+  lat: 9.94136
+  lng: -84.07967
+  from_home: city
+  walk_time:
+  drive_time: 10 min
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+de+los+Ninos+San+Jose&query_place_id=ChIJMdT6IKDkoI8ROyQVANfe7SM
+  en:
+    text: A huge interactive children's museum in a castle-like former prison, with themed rooms on science, space, dinosaurs
+      and Costa Rica. You can easily spend half a day here. Closed on Mondays.
+    price: Approx. €6 from age 15, approx. €5 for kids; buy tickets online in advance.
+    kids: Top pick for kids; some exhibits are worn, but it's still worth it.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: centro-multicultural-botica-solera
+  name: Centro Multicultural Botica Solera
+  categories:
+  - explore
+  lat: 9.94019
+  lng: -84.08281
+  from_home: city
+  walk_time:
+  drive_time: 10 min
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: 'no'
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - sat
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Centro+Multicultural+Botica+Solera&query_place_id=ChIJaW_ZYaDkoI8RM9Z4UwgrkKw
+  en:
+    text: A beautifully restored historic pharmacy building, now a municipal cultural center with exhibitions. Open on weekdays
+      only. The surrounding area is not very pleasant.
+    price: Free entry.
+    kids: Not really kid-friendly; the surrounding area is not pleasant either.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-arca-de-noe
+  name: Parque Arca de Noé
+  categories:
+  - explore
+  lat: 9.962
+  lng: -84.045
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance:
+  landscape:
+  - park
+  activities:
+  - wildlife
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://maps.app.goo.gl/stsM5sg5zcp258DL6
+  en:
+    text: A small church-run animal park with pools and simple fairground rides. Proceeds support children in need. Closed
+      on Mondays.
+    price: Approx. €6–7 per person.
+    kids: Very kid-friendly and affordable; you can see the animals in about an hour.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-del-este
+  name: Parque del Este
+  categories:
+  - explore
+  lat: 9.94373
+  lng: -84.00966
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance:
+  landscape:
+  - park
+  - forest
+  activities:
+  - hiking
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+del+Este+San+Rafael+Montes+de+Oca
+  en:
+    text: A large, forested park on the hillside above San Rafael de Montes de Oca, with trails, green areas and picnic spots.
+      It's cooler and quieter than the city center.
+    price:
+    kids: Great for a picnic, playgrounds and nature walks.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-la-sabana
+  name: Parque La Sabana
+  categories:
+  - explore
+  lat: 9.93556
+  lng: -84.1045
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance:
+  landscape:
+  - city
+  - park
+  activities:
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Metropolitano+La+Sabana+San+Jose
+  en:
+    text: San José's biggest urban park, built on the site of the old airport, with a lake, sports fields and the National
+      Stadium. On weekends it's full of families.
+    price:
+    kids: Lots of space, playgrounds and ducks at the lake.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: museo-de-arte-costarricense
+  name: Museo de Arte Costarricense
+  categories:
+  - explore
+  lat: 9.93542
+  lng: -84.09903
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+de+Arte+Costarricense+La+Sabana
+  en:
+    text: 'Costa Rican art from the 19th century to today, housed in the former airport terminal. Highlight: the Salón Dorado
+      with its gilded relief of the country''s history. Closed on Mondays.'
+    price: Free entry, including the sculpture garden.
+    kids: The garden is nice for kids; combine with a visit to La Sabana Park.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: museo-de-ciencias-naturales-la-salle
+  name: Museo de Ciencias Naturales La Salle
+  categories:
+  - explore
+  lat: 9.93254
+  lng: -84.11076
+  from_home: city
+  walk_time:
+  drive_time: 15–20 min
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Museo+de+Ciencias+Naturales+La+Salle+San+Jose
+  en:
+    text: A traditional natural history museum with a huge collection of mounted animals, fossils, minerals and shells. Somewhat
+      old-fashioned, but impressive in size. Closed on Mondays.
+    price: Approx. €5 per adult, approx. €3.50 for kids 2–12.
+    kids: Animal fans will love it.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: flea-market-mercado-mayoreo
+  name: Flea Market (Mercado Mayoreo)
+  categories:
+  - explore
+  - shopping
+  lat: 9.93074
+  lng: -84.09391
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance: 3.3 km
+  landscape:
+  - city
+  activities: []
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'yes'
+  closed:
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/place/Flea+Market/@9.93096,-84.1127695,15z/data=!4m10!1m3!11m2!2sxx0uNHn-Z7sVhdW57gRoyMbps1gESg!3e3!3m5!1s0x8fa0e3510f837fe3:0x63413e1ac8824e18!8m2!3d9.93096!4d-84.0937151!16s%2Fg%2F11c2r774th
+  en:
+    text: A big weekend market inside the wholesale market hall next to the Municipalidad de San José, open Saturday and Sunday
+      from 7 am to 1 pm. It's a colorful mix of tropical fruit, everyday goods and second-hand finds at low prices, a real
+      local experience.
+    price:
+    kids: Kids enjoy the fruit stalls, but it gets crowded – go early and bring a carrier.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur Sa/So 7–13 Uhr
+- id: spirogyra-butterfly-garden
+  name: Spirogyra Butterfly Garden
+  categories:
+  - explore
+  lat: 9.9399
+  lng: -84.07291
+  from_home: city
+  walk_time: 15 min
+  drive_time: 5 min
+  distance: 1.3 km
+  landscape:
+  - city
+  - park
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Spirogyra+Butterfly+Garden&query_place_id=ChIJaxqmmZ3koI8R7_V-Ad8qPAQ
+  en:
+    text: A small netted butterfly garden in the middle of the city, with many species and colorful flowers. A steep trail
+      behind it leads down to a river.
+    price: Approx. €6–7 per person.
+    kids: Great for kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: feria-verde-de-aranjuez
+  name: Feria Verde de Aranjuez
+  categories:
+  - explore
+  - food
+  - shopping
+  lat: 9.939
+  lng: -84.07
+  from_home: city
+  walk_time: 20 min
+  drive_time: 5 min
+  distance: 1.5 km
+  landscape:
+  - city
+  activities: []
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: partly
+  closed:
+  - sun
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Feria+Verde+de+Aranjuez+San+Jose
+  en:
+    text: An organic farmers' market in Barrio Aranjuez on Saturday mornings, with local produce, food stalls and a relaxed
+      community atmosphere. A good place for breakfast and fresh fruit.
+    price:
+    kids: Very family-friendly; lots of kids, often music.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur Sa vormittags
+- id: teatro-de-bolsillo
+  name: Teatro de Bolsillo
+  categories:
+  - explore
+  lat: 9.93226
+  lng: -84.05163
+  from_home: city
+  walk_time: 20 min
+  drive_time: 5 min
+  distance: 1.6 km
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Teatro+de+Bolsillo+San+Pedro&query_place_id=ChIJ5_FogXXjoI8RA0ZDWbLkogI
+  en:
+    text: A tiny independent theater with an intimate atmosphere, showing plays, dance and puppet shows. It also offers theater
+      workshops for children.
+    price: Tickets vary by show.
+    kids: Check the program for puppet or children's shows.
+  de:
+    text:
+    price:
+    kids:
+  note: Preis je nach Vorstellung
+- id: parque-la-libertad
+  name: Parque La Libertad
+  categories:
+  - explore
+  lat: 9.88875
+  lng: -84.03443
+  from_home: city
+  walk_time:
+  drive_time: 20 min
+  distance:
+  landscape:
+  - park
+  activities:
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+La+Libertad+Costa+Rica&query_place_id=ChIJ5fwQQjTioI8RNdA0C8wr_zo
+  en:
+    text: A large, well-kept park on former cement-works land, with green areas, trails, a stage and cultural events. Good
+      security.
+    price:
+    kids: Play areas and lots of room; ideal for a family picnic.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: butterfly-kingdom
+  name: Butterfly Kingdom
+  categories:
+  - explore
+  - cafe
+  lat: 9.93
+  lng: -84.122
+  from_home: city
+  walk_time:
+  drive_time: 25 min
+  distance: 7 km
+  landscape:
+  - park
+  activities:
+  - wildlife
+  - hiking
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Mariposario+Butterfly+Kingdom+Escazu&query_place_id=ChIJr0z1OJr8oI8R7wV2P1fGWB4
+  en:
+    text: A butterfly sanctuary where visitors can feed the butterflies and see colorful birds. It also has a short guided
+      tour on the butterfly life cycle, a hiking trail and a café-restaurant.
+    price: Approx. €10 per adult incl. guided tour.
+    kids: Very kid-friendly, with play areas in the restaurant section.
+  de:
+    text:
+    price:
+    kids:
+  note: Café-Restaurant mit Spielbereich
+- id: refugio-animal-de-costa-rica
+  name: Refugio Animal de Costa Rica
+  categories:
+  - explore
+  lat: 9.93341
+  lng: -84.16665
+  from_home: city
+  walk_time:
+  drive_time: 30 min
+  distance: 11 km
+  landscape:
+  - park
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed:
+  - mon
+  closed_unsure: true
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Refugio+Animal+de+Costa+Rica+Santa+Ana&query_place_id=ChIJaTPM6gz8oI8RlhTK6wLhSzg
+  en:
+    text: A wildlife rescue center caring for sloths, monkeys, snakes and birds. Guided tours explain each animal's story.
+      Possibly closed on Mondays – check before you go.
+    price: Approx. €33–39 per adult for the guided tour.
+    kids: Excellent for kids, with up-close sloths.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: toucan-rescue-ranch
+  name: Toucan Rescue Ranch
+  categories:
+  - explore
+  lat: 10.0405
+  lng: -84.075
+  from_home: city
+  walk_time:
+  drive_time: 35 min
+  distance:
+  landscape:
+  - forest
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Toucan+Rescue+Ranch+San+Isidro+Heredia
+  en:
+    text: A well-known rescue and rehabilitation center for sloths, toucans, owls and other wildlife. Visits are by guided
+      tour only, and you need to book ahead. Closed on Mondays.
+    price: Classic Ranch Tour approx. €32; Nocturnal Tour approx. €21.
+    kids: Great for animal-loving kids; check the minimum age for tours when booking.
+  de:
+    text:
+    price:
+    kids:
+  note: Mindestalter bei Buchung prüfen
+- id: museo-de-cultura-popular
+  name: Museo de Cultura Popular
+  categories:
+  - explore
+  lat: 10.01725
+  lng: -84.11464
+  from_home: city
+  walk_time:
+  drive_time: 30 min
+  distance:
+  landscape:
+  - park
+  activities:
+  - culture
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: partly
+  closed:
+  - mon
+  - tue
+  - wed
+  - thu
+  - fri
+  - sat
+  closed_unsure: true
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Museo+de+Cultura+Popular+Santa+Lucia+Barva
+  en:
+    text: A historic adobe farmhouse run by the Universidad Nacional, showing rural Costa Rican life around 1900. Individual
+      visitors are mainly welcome on Sundays; on other days it usually opens for booked groups only.
+    price: Small entrance fee
+    kids: Gardens and old-style kitchen are fun; best on weekends.
+  de:
+    text:
+    price:
+    kids:
+  note: Einzelbesucher offenbar nur So 10–17 Uhr; Mo–Sa nur Gruppen mit Reservierung
+- id: rescate-wildlife-rescue-center
+  name: Rescate Wildlife Rescue Center
+  categories:
+  - explore
+  lat: 10.001
+  lng: -84.2915
+  from_home: city
+  walk_time:
+  drive_time: 40–45 min
+  distance:
+  landscape:
+  - park
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.0
+  link: https://www.google.com/maps/search/?api=1&query=Rescate+Wildlife+Rescue+Center+La+Garita
+  en:
+    text: Formerly Zoo Ave, now one of the country's largest wildlife rescue centers, with many native birds, monkeys and
+      other animals in spacious enclosures. It's about 45 minutes by car.
+    price: Approx. €30 per adult.
+    kids: Very kid-friendly, with wide paths suitable for strollers.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: volcan-irazu
+  name: Volcán Irazú
+  categories:
+  - explore
+  lat: 9.9814
+  lng: -83.8477
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - volcano
+  activities:
+  - hiking
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Volcan+Irazu
+  en:
+    text: Costa Rica's highest active volcano (3,432 m). You can walk almost to the crater rim, and on clear mornings you
+      can see both oceans. It's cold and windy at the top. Visits must be booked online via SINAC.
+    price: Approx. €15 per adult, €5 for kids 2–12.
+    kids: Short, easy paths from the parking lot; bring warm layers and go early before the clouds.
+  de:
+    text:
+    price:
+    kids:
+  note: Früh fahren; online buchen
+- id: volcan-barva
+  name: Volcán Barva
+  categories:
+  - explore
+  lat: 10.134
+  lng: -84.1055
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - volcano
+  - forest
+  activities:
+  - hiking
+  effort: moderate
+  kids: limited
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Volcan+Barva+Braulio+Carrillo
+  en:
+    text: Part of Braulio Carrillo National Park, with cloud-forest trails to a crater lagoon. The access road is rough, so
+      a 4x4 is recommended.
+    price: Approx. €10 per adult; book online via SINAC.
+    kids: Better for older kids – the trails are often muddy, so small ones need a carrier.
+  de:
+    text:
+    price:
+    kids:
+  note: 4x4 empfohlen
+- id: volcan-poas
+  name: Volcán Poás
+  categories:
+  - explore
+  lat: 10.1977
+  lng: -84.2308
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - volcano
+  activities:
+  - hiking
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Volcan+Poas
+  en:
+    text: One of the world's largest active craters, often with a turquoise acid lake. The park closes during periods of volcanic
+      activity. Visits must be booked online via SINAC.
+    price: Approx. €15 per adult, €5 for kids 2–12 (incl. tax).
+    kids: Short paved path to the viewpoint; check current status and book in advance.
+  de:
+    text:
+    price:
+    kids:
+  note: Status vorher prüfen
+- id: sarchi
+  name: Sarchí
+  categories:
+  - explore
+  - shopping
+  lat: 10.092
+  lng: -84.347
+  from_home: daytrip
+  walk_time:
+  drive_time: 1 hr
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Sarchi+Costa+Rica
+  en:
+    text: The small mountain town known as Costa Rica's capital of handicrafts, especially the brightly painted oxcarts that
+      are a national symbol. The town is also known for carved wooden furniture and souvenirs.
+    price:
+    kids: 'Very kid-friendly: short visits, bright colors, a giant oxcart and a working water wheel.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: catarata-del-toro
+  name: Catarata del Toro
+  categories:
+  - explore
+  lat: 10.2534
+  lng: -84.2726
+  from_home: daytrip
+  walk_time:
+  drive_time: 2 hrs
+  distance:
+  landscape:
+  - waterfall
+  - forest
+  activities:
+  - hiking
+  - wildlife
+  effort: moderate
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Catarata+del+Toro+Bajos+del+Toro
+  en:
+    text: At about 82 m, one of the tallest waterfalls in Costa Rica, plunging into an extinct volcanic crater. It's on a
+      private reserve with trails, a hummingbird garden and a restaurant. The hike to the base is about 3 km round trip and
+      involves almost 400 stairs. Closed on Sundays.
+    price: Approx. €13 per person, or €21 with the Blue Falls combo.
+    kids: The viewpoint at the top and the hummingbird garden are easy and worth it with small kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Aussichtspunkt gemütlich, Abstieg sportlich
+- id: la-paz-waterfall-gardens
+  name: La Paz Waterfall Gardens
+  categories:
+  - explore
+  lat: 10.2041
+  lng: -84.1624
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - waterfall
+  - forest
+  activities:
+  - wildlife
+  - hiking
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 3
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=La+Paz+Waterfall+Gardens
+  en:
+    text: A private nature park on the slopes of Poás volcano, with five waterfalls and the country's largest animal sanctuary,
+      home to over 100 species. A trail leads past all five waterfalls, and at the end a free shuttle takes you back up to
+      the entrance so you don't have to hike uphill.
+    price: Approx. €55 per adult, €39 for kids 3–12 (incl. tax); free under 3.
+    kids: 'One of the best family outings near San José: lots of animals in a compact area, and the shuttle saves tired legs.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: bajos-del-toro
+  name: Bajos del Toro
+  categories:
+  - explore
+  lat: 10.2134
+  lng: -84.2996
+  from_home: daytrip
+  walk_time:
+  drive_time: 2 hrs
+  distance:
+  landscape:
+  - waterfall
+  - lake_river
+  activities:
+  - hiking
+  - swimming
+  effort: moderate
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Bajos+del+Toro+Alajuela+Costa+Rica
+  en:
+    text: 'A tiny farming village on the back side of Poás volcano, known as Costa Rica’s “land of waterfalls”. Besides Catarata
+      del Toro, there are the Blue Falls (Cataratas Las Gemelas): sky-blue waterfalls and a calm blue pool where you can swim.
+      Closed on Sundays. A friend has an AirBnB here and also offers a Guide for the Region.'
+    price: Blue Falls approx. €13 per adult; combo with Catarata del Toro approx. €21
+    kids: Good for older kids who can walk; the water is very cold
+  de:
+    text:
+    price:
+    kids:
+  note: Blue Falls sonntags zu; Wasser sehr kalt
+- id: franco-escalante
+  name: Franco Escalante
+  categories:
+  - cafe
+  - food
+  lat: 9.9352
+  lng: -84.0607
+  from_home: walk
+  walk_time: 1 min
+  drive_time:
+  distance: 50 m
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Franco+Escalante&query_place_id=ChIJUVXkmn7joI8R0IPE5CJ9Tv0
+  en:
+    text: Popular all-day café with excellent coffee, pastries and brunch, plus a leafy covered patio. Often busy on weekends.
+    price:
+    kids: Relaxed and family-friendly; good for breakfast with kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: mozza-pasta-pizza
+  name: Mozza Pasta Pizza
+  categories:
+  - food
+  lat: 9.9342
+  lng: -84.0612
+  from_home: walk
+  walk_time: 1 min
+  drive_time:
+  distance: 20 m
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed:
+  - mon
+  - tue
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Mozza+Pasta+Pizza&query_place_id=ChIJb9hGmv7joI8RcCZXIU3Dq6A
+  en:
+    text: Homemade pizza and fresh pasta, with gluten-free and dairy-free options. Small and casual. Open Wednesday to Sunday.
+    price:
+    kids: Pizza works for kids; easy early dinner.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: vinoteca-3396
+  name: Vinoteca 3396
+  categories:
+  - nightlife
+  lat: 9.9355
+  lng: -84.062
+  from_home: walk
+  walk_time: 3 min
+  drive_time:
+  distance: 250 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed:
+  - sun
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Vinoteca+3396&query_place_id=ChIJkem-xy7joI8RC2MjAREA2zQ
+  en:
+    text: Cozy wine bar in a house-like space, known for an unusually good wine list, creative cocktails and small plates.
+      Evenings only, closed Sunday and Monday.
+    price:
+    kids: Not kid-friendly – an evening wine bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: pintacafe
+  name: Pintacafé
+  categories:
+  - cafe
+  - explore
+  lat: 9.9358
+  lng: -84.0598
+  from_home: walk
+  walk_time: 3 min
+  drive_time:
+  distance: 250 m
+  landscape:
+  - city
+  activities:
+  - play
+  effort: easy
+  kids: great
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.google.com/maps/search/?api=1&query=Pintacafe+Escalante&query_place_id=ChIJyyfY70zjoI8R3JypKbhWnyo
+  en:
+    text: A café where you paint your own ceramics; pieces are charged separately. The coffee is secondary, the painting is
+      the point.
+    price:
+    kids: Great activity for kids on a rainy afternoon.
+  de:
+    text:
+    price:
+    kids:
+  note: Keramik wird extra berechnet (bis ca. 47 €)
+- id: apotecario
+  name: Apotecario
+  categories:
+  - food
+  - nightlife
+  lat: 9.9348
+  lng: -84.0615
+  from_home: walk
+  walk_time: 2 min
+  drive_time:
+  distance: 150 m
+  landscape: []
+  activities: []
+  effort:
+  kids: limited
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Apotecario+Escalante&query_place_id=ChIJh18vgH7joI8RdTE2NwjOa18
+  en:
+    text: Restaurant, bakery and speakeasy-style cocktail bar in one, with inventive dishes and regular live music.
+    price:
+    kids: Better for adults – cocktail bar in the evening; lunch works with kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Spanne bis ca. 57 €
+- id: lolos
+  name: Lolo’s
+  categories:
+  - food
+  lat: 9.933
+  lng: -84.0632
+  from_home: walk
+  walk_time: 4 min
+  drive_time:
+  distance: 300 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed:
+  - sun
+  - mon
+  - tue
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Lolos+Pizza+San+Jose&query_place_id=ChIJMYzkMHnjoI8RQg8AAf0Wkus
+  en:
+    text: 'A hidden gem by the railway tracks: you ring the doorbell to get in. Thin-crust pizza and house sangria in a cozy
+      setting. Open Wednesday to Saturday evenings only.'
+    price:
+    kids: Not really kid-friendly – small and evenings only.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur abends
+- id: wilk
+  name: Wilk
+  categories:
+  - nightlife
+  - food
+  lat: 9.9346
+  lng: -84.0592
+  from_home: walk
+  walk_time: 3 min
+  drive_time:
+  distance: 200 m
+  landscape: []
+  activities: []
+  effort:
+  kids: limited
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Wilk+Craft+Beer&query_place_id=ChIJbfqhiX7joI8RSNdAL33uIp0
+  en:
+    text: Craft beer bar opposite the Fresh Market, with a wide tap selection and good pub food such as fish and chips or
+      tacos. Lively on weekend nights.
+    price:
+    kids: Not kid-friendly in the evening – a lively craft beer bar; an early bite is fine.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: soberanos-brewers-escalante
+  name: Soberanos Brewers Escalante
+  categories:
+  - food
+  - nightlife
+  lat: 9.936
+  lng: -84.0628
+  from_home: walk
+  walk_time: 4 min
+  drive_time:
+  distance: 300 m
+  landscape: []
+  activities: []
+  effort:
+  kids: limited
+  price:
+    type: food
+    level: 3
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Soberanos+Brewers+Escalante&query_place_id=ChIJy1HMbsvjoI8RicK2uUFNrE0
+  en:
+    text: Local brewery with its own beers and an Asian-influenced menu (gyozas, bowls, pad thai). Seating is upstairs, reached
+      by stairs.
+    price:
+    kids: OK for an early meal; seating is upstairs, reached by stairs.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur über Treppe
+- id: jardin-de-lolita
+  name: Jardín de Lolita
+  categories:
+  - food
+  - nightlife
+  lat: 9.9353
+  lng: -84.0668
+  from_home: walk
+  walk_time: 5 min
+  drive_time:
+  distance: 350 m
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 2
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Jardin+de+Lolita&query_place_id=ChIJMbaSe3zjoI8RkRYMY2BzWkg
+  en:
+    text: Mostly outdoor, artsy food hall next to the Antigua Aduana, with many stalls (grill, ceviche, tacos, pizza, burgers)
+      and several bars. Popular with locals.
+    price:
+    kids: 'Very kid-friendly: play areas and lots of choice for picky eaters.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: amasa-escalante
+  name: Amasa Escalante
+  categories:
+  - cafe
+  lat: 9.9368
+  lng: -84.058
+  from_home: walk
+  walk_time: 6 min
+  drive_time:
+  distance: 480 m
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - sun
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Amasa+Escalante&query_place_id=ChIJX1Vk6xLjoI8RW3RsOc70taI
+  en:
+    text: Small bakery-café known for its sourdough bread, focaccia and pastries, plus very good coffee. Open Tuesday to Saturday.
+    price:
+    kids: Pastries make an easy kids' treat; small space.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: cafeoteca
+  name: Cafeoteca
+  categories:
+  - cafe
+  - food
+  lat: 9.9344
+  lng: -84.0605
+  from_home: walk
+  walk_time: 1 min
+  drive_time:
+  distance: 50 m
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Cafeoteca+Escalante&query_place_id=ChIJT0f9H3zjoI8Rf-A_33X5ecw
+  en:
+    text: A well-known specialty coffee house with around ten single-origin coffees from different Costa Rican regions, brewed
+      to order (V60 etc.). It also has a solid breakfast and brunch menu, pastries and chocolate. Open daily from 7 am, closed
+      Mondays.
+    price:
+    kids: 'Very kid-friendly: there''s a small play area inside and a kids'' menu.'
+  de:
+    text:
+    price:
+    kids:
+  note: Spielecke, Kindermenü
+- id: bless-coffee-shop
+  name: Bless Coffee Shop
+  categories:
+  - cafe
+  lat: 9.935
+  lng: -84.0625
+  from_home: walk
+  walk_time: 3 min
+  drive_time:
+  distance: 250 m
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Bless+Coffee+Shop+Escalante&query_place_id=ChIJ98cZSADjoI8RnMWgeFeJzpM
+  en:
+    text: A fairly new, elegant café with excellent pour-over coffee, brunch dishes and empanadas. Highlights are the indoor
+      garden and a quiet courtyard at the back. Best for breakfast or a coffee break rather than lunch or dinner. Open daily.
+    price:
+    kids: The quiet courtyard is pleasant with little ones.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: la-buenos-aires
+  name: La Buenos Aires
+  categories:
+  - nightlife
+  lat: 9.932
+  lng: -84.064
+  from_home: walk
+  walk_time: 6 min
+  drive_time:
+  distance: 500 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=La+Buenos+Aires+bar+Escalante&query_place_id=ChIJTe80pn3joI8RstWxqgzdqpc
+  en:
+    text: A long-standing local bar on the edge of Escalante, cheaper than most places nearby. Good for beers and snacks;
+      reviews of the food are mixed.
+    price:
+    kids: Not kid-friendly – a local bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: taco-taco-los-yoses
+  name: Taco Taco – Los Yoses
+  categories:
+  - food
+  lat: 9.9325
+  lng: -84.0555
+  from_home: walk
+  walk_time: 8 min
+  drive_time:
+  distance: 650 m
+  landscape: []
+  activities: []
+  effort:
+  kids: limited
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Taco+Taco+Los+Yoses&query_place_id=ChIJySrkfAbjoI8R3aRT6GTRcD8
+  en:
+    text: Busy, small taqueria with tasty tacos, birria and loaded fries at fair prices. Limited seating; also good for takeaway.
+    price:
+    kids: Fine for a quick bite; little space for a stroller.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: cumpanis
+  name: Cumpanis
+  categories:
+  - cafe
+  lat: 9.933
+  lng: -84.0525
+  from_home: walk
+  walk_time: 10 min
+  drive_time:
+  distance: 850 m
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Panaderia+Cumpanis&query_place_id=ChIJLxtXkXjjoI8Rp2iIguTL91c
+  en:
+    text: Bright, minimalist bakery café with excellent breads, sandwiches, pastries and specialty coffee. Open daily from
+      7 am.
+    price:
+    kids: Calm and spacious; good for breakfast with kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: rafas-bar
+  name: Rafa’s Bar
+  categories:
+  - nightlife
+  lat: 9.9318
+  lng: -84.066
+  from_home: walk
+  walk_time: 8 min
+  drive_time:
+  distance: 650 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Rafas+Bar+San+Jose&query_place_id=ChIJbW4tt3zjoI8Ry5hTNRXEua8
+  en:
+    text: A classic, affordable local bar with a courtyard and sports on TV, popular as a first stop before going out. Simple,
+      cheap Tico food.
+    price:
+    kids: Not kid-friendly – a bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: divina-providencia-taberna-tropical
+  name: Divina Providencia Taberna Tropical
+  categories:
+  - nightlife
+  lat: 9.935
+  lng: -84.069
+  from_home: walk
+  walk_time: 10 min
+  drive_time:
+  distance: 750 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - sun
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Divina+Providencia+Taberna+Tropical&query_place_id=ChIJg6l0nA3joI8Ri9dhNkicWFs
+  en:
+    text: A cozy, speakeasy-style cocktail bar east of the Parque Nacional, with excellent drinks, small plates and a DJ.
+      Opens at 7 pm, closed Sunday and Monday.
+    price:
+    kids: Not kid-friendly – an evening cocktail bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: el-acapulco
+  name: El Acapulco
+  categories:
+  - nightlife
+  - food
+  lat: 9.9328
+  lng: -84.0675
+  from_home: walk
+  walk_time: 10 min
+  drive_time:
+  distance: 850 m
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=El+Acapulco+San+Jose&query_place_id=ChIJHWApp2TjoI8RP1g762qHmJs
+  en:
+    text: An old-school San José bar that feels unchanged for decades, with a long menu of bar food such as ceviche and patacones.
+      Cheap and full of character.
+    price:
+    kids: Not kid-friendly – an old-school bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: club-mambo
+  name: Club Mambo
+  categories:
+  - nightlife
+  lat: 9.932
+  lng: -84.0705
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1 km
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 3
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Club+Mambo+San+Jose&query_place_id=ChIJCYafVcfjoI8Ry6yYJUsrnq8
+  en:
+    text: A small club in a backyard next to the National Museum, with salsa nights and electronic music. Check their Instagram
+      for event dates.
+    price:
+    kids: Not kid-friendly – a nightclub.
+  de:
+    text:
+    price:
+    kids:
+  note: Termine auf Instagram
+- id: lunix-club
+  name: Lunix Club
+  categories:
+  - nightlife
+  lat: 9.9318
+  lng: -84.0712
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1 km
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Lunix+Club+San+Jose&query_place_id=ChIJJQxRYlXjoI8RDWZce26pojU
+  en:
+    text: A cheap bar with karaoke and events in the basement, next to the National Museum and the train tracks.
+    price:
+    kids: Not kid-friendly – a karaoke bar.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: la-casona-de-laly-alameda
+  name: La Casona de Laly • Alameda
+  categories:
+  - food
+  lat: 9.931
+  lng: -84.072
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.2 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=La+Casona+de+Laly+Alameda&query_place_id=ChIJswgpUH_koI8Rl2UzAlH9CtQ
+  en:
+    text: A soda-style restaurant with a huge menu of Costa Rican classics such as casados and rice dishes, generous portions
+      and fair prices.
+    price:
+    kids: Family-friendly and relaxed.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: el-desvan
+  name: El Desván
+  categories:
+  - food
+  - cafe
+  lat: 9.932
+  lng: -84.049
+  from_home: walk
+  walk_time: 15 min
+  drive_time:
+  distance: 1.3 km
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=El+Desvan+San+Jose&query_place_id=ChIJ0R97PJ_joI8R3IEPUQ5JsNE
+  en:
+    text: Highly rated small restaurant for breakfast, lunch and burgers, with friendly service and good prices. Trains pass
+      right by in the morning / late afternoon.
+    price:
+    kids: The passing trains are a big hit with kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Züge fahren vorbei
+- id: heladeria-pops-barrio-chino
+  name: Heladería POPS Barrio Chino
+  categories:
+  - cafe
+  lat: 9.9285
+  lng: -84.0795
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.5 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Heladeria+POPS+Barrio+Chino&query_place_id=ChIJf5jlIgDjoI8RyJWCla7kyTw
+  en:
+    text: A branch of Costa Rica's classic ice cream chain on the Barrio Chino pedestrian street.
+    price:
+    kids: Ice cream break on a walk through the center.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: xing-fu-tang-taiwan-no-1
+  name: Xing Fu Tang (Taiwan Nº.1)
+  categories:
+  - cafe
+  lat: 9.9282
+  lng: -84.079
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.5 km
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Restaurant+Taiwan+No1+Xing+Fu+Tang&query_place_id=ChIJN3ZOcEfjoI8R-YR8J1_8M-g
+  en:
+    text: A popular Taiwanese bubble tea house in Barrio Chino, known for its brown sugar milk tea, very soft tapioca pearls
+      and a wide range of flavors.
+    price:
+    kids: Kids love it, with lots of choice and fun-looking drinks.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: el-balcon
+  name: El Balcón
+  categories:
+  - nightlife
+  lat: 9.9335
+  lng: -84.078
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.6 km
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=El+Balcon+San+Jose&query_place_id=ChIJ8daQw8TjoI8RC1BWr3PAbCU
+  en:
+    text: A Latin dance club with salsa, merengue, cumbia, bolero and swing criollo all night. Cover charge; it gets crowded,
+      so arrive early.
+    price:
+    kids: Not kid-friendly – a dance club.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: cantina-la-argentina
+  name: Cantina La Argentina
+  categories:
+  - nightlife
+  - food
+  lat: 9.934
+  lng: -84.0745
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.7 km
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Cantina+La+Argentina+San+Jose&query_place_id=ChIJP6kqjWbjoI8RNyTNYJXPHfA
+  en:
+    text: A small traditional cantina near the crafts market that serves freshly fried empanadas, very cheap and local.
+    price:
+    kids: Not really kid-friendly – a cantina, but the empanadas are great to take away.
+  de:
+    text:
+    price:
+    kids:
+  note: Empanadas auch zum Mitnehmen
+- id: el-buho
+  name: El Búho
+  categories:
+  - food
+  lat: 9.9345
+  lng: -84.05
+  from_home: walk
+  walk_time: 25 min
+  drive_time:
+  distance: 1.8 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=El+Buho+San+Pedro&query_place_id=ChIJ2xJdXYbjoI8R1MIonb6iiGs
+  en:
+    text: A cozy vegetarian and vegan restaurant near the university, with bowls, tacos, wraps and affordable lunch specials.
+      Closes at 6 pm, closed Sunday.
+    price:
+    kids: Casual and welcoming; lunch specials are easy with kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Bis 18 Uhr
+- id: fitos-bar
+  name: Fito’s Bar
+  categories:
+  - nightlife
+  - food
+  lat: 9.933
+  lng: -84.048
+  from_home: walk
+  walk_time: 20 min
+  drive_time:
+  distance: 1.5 km
+  landscape: []
+  activities: []
+  effort:
+  kids: limited
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Fitos+Bar+San+Pedro&query_place_id=ChIJNWzClobjoI8RtriIDUEzpuI
+  en:
+    text: A classic, very popular local bar in a historic building right by the railway line in San Pedro. It's known for
+      hearty Costa Rican bar food like yuca, plantains with cheese and rondón, plus cheap, large beers. Lively and often loud
+      with live music. Open daily from 11:30 am until late.
+    price:
+    kids: Fine for an early lunch; turns into a loud bar in the evening.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: restaurante-caribbean
+  name: Restaurante Caribbean
+  categories:
+  - food
+  lat: 9.942
+  lng: -84.056
+  from_home: walk
+  walk_time: 15–20 min
+  drive_time:
+  distance: 1.1 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Restaurante+Caribbean+Guadalupe&query_place_id=ChIJNzACmoHkoI8R7U7frEl2Uq4
+  en:
+    text: An unassuming spot serving authentic Costa Rican Caribbean food at reasonable prices. It doesn't look like much
+      from outside, but the food and the warm hosts get great reviews. Open daily from 9 am until late.
+    price:
+    kids: Relaxed and casual; mild rice and beans work well for kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: amon-solar
+  name: Amón Solar
+  categories:
+  - nightlife
+  lat: 9.939
+  lng: -84.0745
+  from_home: city
+  walk_time:
+  drive_time: 10 min
+  distance:
+  landscape: []
+  activities: []
+  effort:
+  kids: 'no'
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Amon+Solar&query_place_id=ChIJB9C-1mHjoI8RktEP47VAfqU
+  en:
+    text: An old house turned bar and music venue, with regular jazz and concerts in the basement, salsa on Thursdays and
+      food service.
+    price:
+    kids: Not kid-friendly – a bar and music venue.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: lolo-moras-ice-cream
+  name: Lolo Mora’s Ice Cream
+  categories:
+  - cafe
+  lat: 9.93474
+  lng: -84.08201
+  from_home: city
+  walk_time:
+  drive_time: 10 min
+  distance:
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Lolo+Mora+Mercado+Central&query_place_id=ChIJkVetbl7joI8R1n2RrxUWRQg
+  en:
+    text: A legendary family stand inside the Mercado Central, serving traditional spiced "helado de sorbetera" since 1901,
+      in essentially one flavor. Closed on Sundays.
+    price:
+    kids: A must for kids, best combined with a market visit.
+  de:
+    text:
+    price:
+    kids:
+  note: Im Mercado Central
+- id: stella-ristorante
+  name: Stella Ristorante
+  categories:
+  - food
+  lat: 9.9405
+  lng: -84.1115
+  from_home: city
+  walk_time:
+  drive_time: 15 min
+  distance: 5 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Stella+Ristorante+San+Jose&query_place_id=ChIJB2fk2Pj7oI8RO4Sqg4qO3ao
+  en:
+    text: A quiet Italian restaurant north of the National Stadium, with good pizza crust, soups and generous portions.
+    price:
+    kids: Easy to combine with a La Sabana visit.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: corazon-contento-pasteleria
+  name: Corazón Contento Pastelería
+  categories:
+  - cafe
+  lat: 9.942
+  lng: -84.12
+  from_home: city
+  walk_time:
+  drive_time: 20 min
+  distance: 6 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 1
+  indoor: 'yes'
+  closed:
+  - mon
+  - tue
+  - wed
+  - thu
+  closed_unsure: false
+  tip: false
+  visit_hours: 0.75
+  link: https://www.google.com/maps/search/?api=1&query=Corazon+Contento+Pasteleria&query_place_id=ChIJq1JjJof7oI8RVSp2kYvlowE
+  en:
+    text: A creative ice cream and pastry shop using local fruits and vegetables, considered one of the best dessert spots
+      in the city. Open Friday to Sunday only.
+    price:
+    kids: Perfect treat after La Sabana.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: la-posada-de-las-brujas
+  name: La Posada de las Brujas
+  categories:
+  - food
+  lat: 9.9165
+  lng: -84.1395
+  from_home: city
+  walk_time:
+  drive_time: 25 min
+  distance:
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=La+Posada+de+las+Brujas+Escazu&query_place_id=ChIJExja7Yz8oI8RbmPUolcKoBo
+  en:
+    text: A hugely popular local restaurant with Costa Rican and grill food, good cocktails and a warm atmosphere. Closed
+      on Mondays.
+    price:
+    kids: Family-friendly and spacious; good for groups.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: cafe-do-ceu
+  name: Café do Céu
+  categories:
+  - cafe
+  - food
+  lat: 9.933
+  lng: -84.183
+  from_home: city
+  walk_time:
+  drive_time: 30 min
+  distance: 12 km
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Cafe+do+Ceu+Santa+Ana&query_place_id=ChIJTSIOSwD9oI8RXHw75IK4gzs
+  en:
+    text: A family-run Brazilian café with homemade pastries, coxinhas and traditional dishes, plus excellent coffee. Closed
+      on Mondays.
+    price:
+    kids: Warm, homey atmosphere; good for breakfast with kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: garden-cafe
+  name: Garden Café
+  categories:
+  - cafe
+  - food
+  lat: 9.907
+  lng: -83.987
+  from_home: city
+  walk_time:
+  drive_time: 20 min
+  distance:
+  landscape: []
+  activities: []
+  effort:
+  kids: great
+  price:
+    type: food
+    level: 2
+  indoor: partly
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Garden+Cafe+Tres+Rios&query_place_id=ChIJ46xjTRrhoI8RgZgi111xAjM
+  en:
+    text: A serene café set in a lush garden, with lovely decor and a broad menu. There's also a small shop with ceramics
+      and crafts. Reservations are recommended, especially on weekends.
+    price:
+    kids: Lots of space and a garden to explore, great for a relaxed family outing.
+  de:
+    text:
+    price:
+    kids:
+  note: Reservierung empfohlen
+- id: rebel-pizzeria
+  name: Rebel Pizzeria
+  categories:
+  - food
+  lat: 9.94
+  lng: -84.188
+  from_home: city
+  walk_time:
+  drive_time: 30 min
+  distance:
+  landscape: []
+  activities: []
+  effort:
+  kids: good
+  price:
+    type: food
+    level: 2
+  indoor: 'yes'
+  closed:
+  - mon
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.0
+  link: https://www.google.com/maps/search/?api=1&query=Rebel+Pizzeria+Santa+Ana&query_place_id=ChIJvXV94B39oI8R_FSnlSurrps
+  en:
+    text: A relatively new pizzeria with a lively, stylish space and outstanding reviews. Closed Mondays.
+    price:
+    kids: Pizza and a relaxed vibe make it easy with kids; good to combine with the Refugio Animal in Santa Ana.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: chepecletas
+  name: Chepecletas
+  categories:
+  - tours
+  lat:
+  lng:
+  from_home:
+  walk_time:
+  drive_time:
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  - wildlife
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 1.5
+  link: https://www.instagram.com/chepecletascr/?hl=de
+  en:
+    text: 'A San José collective that has been running city tours since 2010. The main format is themed walking "safaris":
+      for example a night tour through Barrio Escalante, Aranjuez and Otoya with stories and legends of these historic neighborhoods,
+      plus tours of historic cantinas, bird-watching walks in the city and photo walks with a photographer giving tips. For
+      visitors there''s also a 3–4 hour bike tour.'
+    price: Walking safaris cost about €10 per person, and children under 12 go free. Booking via WhatsApp at 8849-8316 or
+      Instagram.
+    kids: Daytime walks (birds, photos) work for families and kids under 12 go free; night safaris are less suitable.
+  de:
+    text:
+    price:
+    kids:
+  note: Kinder unter 12 gratis
+- id: el-brujo-tours
+  name: El Brujo Tours
+  categories:
+  - tours
+  lat:
+  lng:
+  from_home:
+  walk_time:
+  drive_time:
+  distance:
+  landscape:
+  - mountains
+  activities:
+  - hiking
+  effort: hard
+  kids: 'no'
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.instagram.com/elbrujotours/
+  en:
+    text: 'A hiking operator based in San Antonio de Escazú, known for guided hikes in the Escazú hills, for example a 15
+      km, high-difficulty sunrise hike to the Cruz de Alajuelita and Cerro Cedral. Their trail snack is popular: fresh bread
+      with cheese and homemade pesto, plus a sugar-cane and ginger drink.'
+    price: Around €35 including a snack.
+    kids: Not for small kids – long, demanding hikes.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: a-la-montana-con-jm
+  name: A la Montaña con JM
+  categories:
+  - tours
+  lat:
+  lng:
+  from_home:
+  walk_time:
+  drive_time:
+  distance:
+  landscape:
+  - mountains
+  - volcano
+  activities:
+  - hiking
+  effort: hard
+  kids: limited
+  price:
+    type: entry
+    level:
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.instagram.com/alamontanajm/?hl=de
+  en:
+    text: A business that plans tours and guides groups of hikers to natural and cultural sites across Costa Rica. The hikes
+      are open to everyone, with groups divided by fitness level, and groups are usually kept under 20 people.
+    price: Prices per trip on Instagram.
+    kids: Mostly long day hikes; only the easy routes work with kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Preise auf Instagram
+- id: chepetown-chepetown
+  name: Chepetown (@chepetown)
+  categories:
+  - tours
+  lat:
+  lng:
+  from_home:
+  walk_time:
+  drive_time:
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort:
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor:
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.instagram.com/chepetown/?hl=de
+  en:
+    text: A social media project on Instagram and TikTok that invites you to see San José with fresh eyes, looking for history,
+      beauty, culture and community in every corner of the city. The videos combine historical facts, spontaneous interviews
+      and current local initiatives, building a bridge between generations.
+    price: Free.
+    kids: A good source of ideas for family walks in the city.
+  de:
+    text:
+    price:
+    kids:
+  note: Instagram/TikTok, kein Ort
+- id: gam-cultural
+  name: GAM Cultural
+  categories:
+  - tours
+  lat:
+  lng:
+  from_home:
+  walk_time:
+  drive_time:
+  distance:
+  landscape:
+  - city
+  activities:
+  - culture
+  effort:
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor:
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 1.5
+  link: https://www.gamcultural.com/cr/
+  en:
+    text: The events calendar for the cultural scene in the Greater Metropolitan Area of San José (GAM). The site lists events
+      across music, exhibitions, theater, dance, nightlife, literature, film and more.
+    price: Free to use; event prices are listed with each event.
+    kids: Search for children's events, puppet theater and family fairs.
+  de:
+    text:
+    price:
+    kids:
+  note: Veranstaltungskalender, kein Ort
+- id: cahuita-parque-nacional-cahuita
+  name: Cahuita & Parque Nacional Cahuita
+  categories:
+  - explore
+  lat: 9.7351
+  lng: -82.8388
+  from_home: country
+  walk_time:
+  drive_time: 4 hrs
+  distance:
+  landscape:
+  - beach
+  - forest
+  activities:
+  - hiking
+  - wildlife
+  - swimming
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Cahuita
+  en:
+    text: A laid-back Afro-Caribbean village with a coastal national park right at its edge. The main draw is the roughly
+      8 km trail along the beach from Cahuita to Punta Cahuita and around to Puerto Vargas, where sloths, howler monkeys,
+      raccoons and coatis are common.
+    price: Park entry by donation (suggested approx. €4–5) or approx. €5 at Puerto Vargas.
+    kids: 'Very kid-friendly: the trail is flat and you''re almost guaranteed to see animals. Playa Blanca near the entrance
+      has calm water for paddling.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: puerto-viejo-de-talamanca
+  name: Puerto Viejo de Talamanca
+  categories:
+  - explore
+  - food
+  - nightlife
+  lat: 9.6497
+  lng: -82.7551
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - beach
+  - city
+  activities:
+  - snorkel_surf
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Puerto+Viejo+de+Talamanca
+  en:
+    text: The liveliest town on the south Caribbean coast, with a mix of Afro-Caribbean, Bribri and international influences.
+      You'll find reggae, surf culture, lots of restaurants and cafés, and an active nightlife.
+    price:
+    kids: Ideal as a base because everything is close and services are good. The beaches right in town are not great for small
+      kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Gut als Basis
+- id: punta-uva
+  name: Punta Uva
+  categories:
+  - explore
+  lat: 9.6409
+  lng: -82.6863
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  - snorkel_surf
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Punta+Uva+Costa+Rica
+  en:
+    text: 'Often called the most beautiful beach on the Caribbean coast: a palm-fringed bay with turquoise water, protected
+      by a reef and a rocky point. There''s natural shade under the trees, and you can rent kayaks. Extra tip: rice and beans
+      at "Selvin" restaurant!'
+    price:
+    kids: 'The best beach for small kids in the area: calm, shallow water and plenty of shade.'
+  de:
+    text:
+    price:
+    kids:
+  note: 'Tipp: Selvin'
+- id: jaguar-rescue-center
+  name: Jaguar Rescue Center
+  categories:
+  - explore
+  lat: 9.6428
+  lng: -82.7235
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - forest
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed:
+  - sun
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Jaguar+Rescue+Center+Playa+Chiquita
+  en:
+    text: A wildlife rescue and rehabilitation center for injured and orphaned animals, including sloths, monkeys, wild cats,
+      anteaters, owls and snakes. Tours Monday to Saturday, closed on Sundays.
+    price: Approx. €21 per adult; kids under 10 free.
+    kids: 'Top pick for kids: the sloths are a guaranteed highlight. Book ahead, as tours fill up.'
+  de:
+    text:
+    price:
+    kids:
+  note: Unter 10 gratis
+- id: refugio-gandoca-manzanillo
+  name: Refugio Gandoca-Manzanillo
+  categories:
+  - explore
+  lat: 9.6358
+  lng: -82.6526
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  - forest
+  activities:
+  - hiking
+  - swimming
+  - snorkel_surf
+  effort: moderate
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Refugio+Gandoca+Manzanillo
+  en:
+    text: A wildlife refuge at the end of the coastal road, near the Panama border, with rainforest, mangroves, coral reefs
+      and quiet beaches.
+    price: Free (donation welcome); guided tours and snorkeling cost extra.
+    kids: The first part of the trail and Manzanillo beach work well with kids. Further on the trail gets hillier and muddier,
+      so a carrier is a must.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: ara-manzanillo
+  name: Ara Manzanillo
+  categories:
+  - explore
+  lat: 9.6317
+  lng: -82.6572
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - forest
+  activities:
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Ara+Manzanillo+Costa+Rica
+  en:
+    text: A project that breeds and releases great green macaws back into the wild. On the tours you can watch the free-flying
+      macaws come to the feeding stations in the early morning or late afternoon.
+    price: Approx. €17 per adult; free under 12. Book ahead.
+    kids: Big, loud, colorful birds up close are a hit with small kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Unter 12 gratis
+- id: tortuguero
+  name: Tortuguero
+  categories:
+  - explore
+  lat: 10.543
+  lng: -83.503
+  from_home: country
+  walk_time:
+  drive_time: 3 hrs to La Pavona + 1 hr by boat
+  distance:
+  landscape:
+  - forest
+  - lake_river
+  - beach
+  activities:
+  - boat
+  - wildlife
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 3
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Tortuguero
+  en:
+    text: A remote village in the north, reachable only by boat or small plane, surrounded by a maze of canals and rainforest.
+      Guided boat tours on the canals reveal caimans, monkeys, sloths, river otters and many birds. Tortuguero is famous for
+      its turtle nesting.
+    price: Park entry approx. €13; usually booked as a 2–3 day lodge package that includes the transfer, boat tours and meals.
+    kids: 'The boat rides are a real adventure, and many lodges have pools. Some activities have age limits, though: kayak
+      tours, for example, often have a minimum age of 9.'
+  de:
+    text:
+    price:
+    kids:
+  note: Meist als Paket mit Übernachtung
+- id: refugio-bahia-junquillal
+  name: Refugio Bahía Junquillal
+  categories:
+  - explore
+  lat: 10.975
+  lng: -85.6955
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Refugio+Bahia+Junquillal+La+Cruz
+  en:
+    text: A small protected bay with calm, clear water and dry forest right behind the beach. It's popular with Tico families
+      for camping.
+    price: Approx. €12 per adult for a day visit.
+    kids: 'Very kid-friendly: calm water, shady trees and often monkeys and iguanas nearby.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: playa-conchal
+  name: Playa Conchal
+  categories:
+  - explore
+  lat: 10.4015
+  lng: -85.8055
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  - snorkel_surf
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Conchal+Guanacaste
+  en:
+    text: A beach made of crushed shells instead of sand, with turquoise, often calm and clear water that's great for snorkeling.
+      Access is via Playa Brasilito.
+    price:
+    kids: 'One of the best beaches for kids in Guanacaste: calm, clear water.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: playa-hermosa-playa-panama
+  name: Playa Hermosa & Playa Panamá
+  categories:
+  - explore
+  lat: 10.5756
+  lng: -85.6784
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Hermosa+Guanacaste
+  en:
+    text: Two bays on the Gulf of Papagayo with calm, gentle waves and dry forest around them. They're quieter than nearby
+      Playas del Coco, with gorgeous sunsets.
+    price:
+    kids: Very family-friendly with calm water; ideal for small kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: tamarindo
+  name: Tamarindo
+  categories:
+  - explore
+  - food
+  - nightlife
+  lat: 10.2984
+  lng: -85.84
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  - city
+  activities:
+  - snorkel_surf
+  - boat
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Tamarindo+Costa+Rica
+  en:
+    text: The busiest beach town in Guanacaste, with lots of hotels, restaurants, nightlife and surf schools. Boat tours go
+      into the estuary to see crocodiles and birds.
+    price:
+    kids: Practical, with lots of infrastructure and beginner waves for older kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: playa-flamingo-playa-potrero
+  name: Playa Flamingo & Playa Potrero
+  categories:
+  - explore
+  lat: 10.4284
+  lng: -85.7933
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Flamingo+Guanacaste
+  en:
+    text: Flamingo is a beautiful white-sand beach with clear water and an upscale feel. Potrero next door is quieter, with
+      calm water and a local vibe.
+    price:
+    kids: Both are generally calm and good for kids.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: santa-teresa
+  name: Santa Teresa
+  categories:
+  - explore
+  - food
+  lat: 9.6416
+  lng: -85.1644
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs incl. ferry
+  distance:
+  landscape:
+  - beach
+  activities:
+  - snorkel_surf
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Santa+Teresa+Costa+Rica
+  en:
+    text: A trendy surf and yoga town with long sandy beaches, stylish restaurants and cafés, and an international crowd.
+      The sunsets are some of the best in the country.
+    price:
+    kids: Good for families who like a relaxed vibe; there are surf schools for older kids. The waves and currents are strong,
+      though, so swimming with small children is only safe in tide pools.
+  de:
+    text:
+    price:
+    kids:
+  note: Starke Strömung
+- id: montezuma
+  name: Montezuma
+  categories:
+  - explore
+  lat: 9.655
+  lng: -85.069
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs incl. ferry
+  distance:
+  landscape:
+  - beach
+  - waterfall
+  activities:
+  - hiking
+  - swimming
+  - boat
+  effort: moderate
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Montezuma+Costa+Rica
+  en:
+    text: A small bohemian village with a hippie vibe, jungle reaching right down to the beach, and a well-known waterfall
+      reached by a short hike along a river. Nearby is the Cabo Blanco Nature Reserve, Costa Rica's first protected area.
+      Boat trips go to Isla Tortuga.
+    price:
+    kids: Nice for families.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: samara
+  name: Sámara
+  categories:
+  - explore
+  lat: 9.8834
+  lng: -85.5289
+  from_home: country
+  walk_time:
+  drive_time: 4 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  - snorkel_surf
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Samara+Costa+Rica
+  en:
+    text: A friendly beach town with a wide bay protected by a reef, so the water is usually calm. There are small restaurants
+      right on the sand, surf schools for beginners, and kayak trips to Isla Chora.
+    price:
+    kids: 'One of the most kid-friendly beaches in the country: shallow, calm water and an easygoing atmosphere. Playa Carrillo,
+      just next door, is a palm-lined dream beach that''s also calm.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: playa-ostional
+  name: Playa Ostional
+  categories:
+  - explore
+  lat: 9.9986
+  lng: -85.7031
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - wildlife
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Refugio+Ostional
+  en:
+    text: A wildlife refuge famous for the "arribadas," when thousands of olive ridley turtles come ashore at once to nest.
+      This happens several times a year, mostly in the rainy season, often around the new moon. Visits are only possible with
+      local guides.
+    price: Approx. €9 per person incl. the mandatory local guide; organized trips from Tamarindo or Playas del Coco approx.
+      €43–69.
+    kids: An incredible experience for kids if you're lucky with the timing. Check arribada dates with the local guide association.
+  de:
+    text:
+    price:
+    kids:
+  note: Nur mit Guide; Arribada-Termine
+- id: playa-mantas
+  name: Playa Mantas
+  categories:
+  - explore
+  lat: 9.7069
+  lng: -84.661
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - swimming
+  - snorkel_surf
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Playa+Mantas+Punta+Leona
+  en:
+    text: A calm, sheltered bay framed by rocky headlands and forest, next to the Punta Leona resort, with Playa Blanca right
+      next door.
+    price:
+    kids: 'Very kid-friendly: calm water and close to San José, so perfect for a day trip. Arrive early on weekends.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-nacional-carara
+  name: Parque Nacional Carara
+  categories:
+  - explore
+  lat: 9.7901
+  lng: -84.5709
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - forest
+  activities:
+  - wildlife
+  - hiking
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Carara
+  en:
+    text: A transition forest between dry and wet regions, best known for its scarlet macaws. There's a short, accessible
+      loop trail right at the entrance. The crocodile bridge over the Río Tárcoles is nearby.
+    price: Approx. €10 per adult, €5 for kids (incl. tax); book online via SINAC.
+    kids: Easy stop on the way to Jacó or Manuel Antonio; the short loop is stroller-friendly.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: jaco
+  name: Jacó
+  categories:
+  - explore
+  - food
+  - nightlife
+  lat: 9.6156
+  lng: -84.6281
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - beach
+  - city
+  activities:
+  - snorkel_surf
+  effort: easy
+  kids: limited
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Jaco+Costa+Rica
+  en:
+    text: 'The closest beach town to San José: a long, dark-sand beach with surf schools, many restaurants and a lively (sometimes
+      rowdy) nightlife.'
+    price:
+    kids: Practical thanks to good infrastructure. But the waves and currents are often strong, and the town is party-heavy.
+      For families, quieter Playa Herradura just north is better.
+  de:
+    text:
+    price:
+    kids:
+  note: Playa Herradura ruhiger
+- id: manuel-antonio
+  name: Manuel Antonio
+  categories:
+  - explore
+  lat: 9.3905
+  lng: -84.145
+  from_home: country
+  walk_time:
+  drive_time: 3 hrs
+  distance:
+  landscape:
+  - beach
+  - forest
+  activities:
+  - wildlife
+  - hiking
+  - swimming
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed:
+  - tue
+  closed_unsure: false
+  tip: true
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Manuel+Antonio
+  en:
+    text: 'Costa Rica''s most visited national park: rainforest that reaches right down to white-sand beaches, with sloths,
+      capuchin and squirrel monkeys, iguanas and raccoons. Tickets must be booked online in advance via SINAC. The park is
+      open 7 am to 4 pm and closed on Tuesdays. A guide with a telescope helps a lot in spotting animals.'
+    price: Approx. €15.50 per adult, approx. €5 for kids 2–12; free under 2.
+    kids: 'One of the best family destinations in the country: easy trails, lots of animals and calm swimming beaches inside
+      the park.'
+  de:
+    text:
+    price:
+    kids:
+  note: ca. 15,50 € (18,08 $), Kinder 2–12 ca. 5 €; 3 Std – Grenzfall Tagesausflug
+- id: corcovado
+  name: Corcovado
+  categories:
+  - explore
+  lat: 8.5452
+  lng: -83.5692
+  from_home: country
+  walk_time:
+  drive_time: 5–6 hrs + boat
+  distance:
+  landscape:
+  - forest
+  activities:
+  - wildlife
+  - hiking
+  effort: hard
+  kids: limited
+  price:
+    type: entry
+    level: 3
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Corcovado
+  en:
+    text: 'One of the most biodiverse places on Earth: remote primary rainforest with tapirs, all four Costa Rican monkey
+      species, scarlet macaws and sometimes even big cats. Entering the park is only allowed with an authorized guide.'
+    price: Day tour approx. €120–140 per adult.
+    kids: 'Possible with small children, but demanding: very early starts, long boat rides and hot, humid hikes.'
+  de:
+    text:
+    price:
+    kids:
+  note: Nur mit Guide
+- id: marino-ballena-uvita
+  name: Marino Ballena & Uvita
+  categories:
+  - explore
+  lat: 9.1531
+  lng: -83.7464
+  from_home: country
+  walk_time:
+  drive_time: 3.5 hrs
+  distance:
+  landscape:
+  - beach
+  activities:
+  - wildlife
+  - boat
+  - swimming
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Marino+Ballena
+  en:
+    text: Famous for the "whale's tail," a sandbar shaped like a whale tail that you can walk on at low tide. Humpback whales
+      visit from July to October and December to April. Whale-watching boat tours leave from Uvita.
+    price: Park entry approx. €5 for everyone over 11; card only. Whale-watching tours cost extra.
+    kids: 'Great for kids: wide beaches, calm water at low tide and a good chance of seeing whales.'
+  de:
+    text:
+    price:
+    kids:
+  note: Wale Jul–Okt, Dez–Apr
+- id: drake-bay
+  name: Drake Bay
+  categories:
+  - explore
+  lat: 8.6948
+  lng: -83.6726
+  from_home: country
+  walk_time:
+  drive_time: 5 hrs to Sierpe + 1.5 hrs by boat
+  distance:
+  landscape:
+  - beach
+  - forest
+  activities:
+  - boat
+  - snorkel_surf
+  - wildlife
+  effort: moderate
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 3.0
+  link: https://www.google.com/maps/search/?api=1&query=Bahia+Drake+Costa+Rica
+  en:
+    text: A remote bay on the Osa Peninsula, reached by a boat ride through the Sierpe mangroves. It's the starting point
+      for Corcovado tours and snorkeling trips to Isla del Caño, with great reefs and often dolphins on the way.
+    price:
+    kids: The mangrove boat ride alone is an adventure. Better for families who like rustic lodges and early mornings.
+  de:
+    text:
+    price:
+    kids:
+  note: Bootstransfer kostet extra
+- id: cerro-de-la-muerte
+  name: Cerro de la Muerte
+  categories:
+  - explore
+  lat: 9.56
+  lng: -83.75
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5–2 hrs
+  distance:
+  landscape:
+  - mountains
+  activities: []
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Cerro+de+la+Muerte+Costa+Rica
+  en:
+    text: The highest stretch of the Interamericana highway, at over 3,000 m. Up here the landscape changes to a high-altitude
+      moorland, often wrapped in fog. On clear mornings you can see both the Pacific and the Caribbean.
+    price:
+    kids: 'Fun as a stop on the way south: cold air, fog and moorland are an experience. Bring warm clothes; temperatures
+      can be just a few degrees above zero.'
+  de:
+    text:
+    price:
+    kids:
+  note: Warme Kleidung
+- id: parque-nacional-los-quetzales
+  name: Parque Nacional Los Quetzales
+  categories:
+  - explore
+  lat: 9.5849
+  lng: -83.8222
+  from_home: daytrip
+  walk_time:
+  drive_time: 2 hrs
+  distance:
+  landscape:
+  - mountains
+  - forest
+  activities:
+  - hiking
+  - wildlife
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Los+Quetzales
+  en:
+    text: A cloud forest national park in the Talamanca mountains, named after the resplendent quetzal bird. The entrance
+      is right off the paved Route 2, so no 4x4 is needed, and there's a large free parking lot and restrooms. Tickets are
+      sold only online via SINAC.
+    price: Approx. €9 per adult and €4 per child.
+    kids: 'Good for families: short trails in cool air, easy access and clean facilities.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: san-gerardo-de-dota
+  name: San Gerardo de Dota
+  categories:
+  - explore
+  lat: 9.5573
+  lng: -83.8052
+  from_home: daytrip
+  walk_time:
+  drive_time: 2.5 hrs
+  distance:
+  landscape:
+  - mountains
+  - forest
+  - lake_river
+  activities:
+  - wildlife
+  - hiking
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=San+Gerardo+de+Dota
+  en:
+    text: A small valley along the Savegre River at around 2,100 m, considered one of the best places in Central America to
+      see the quetzal. The lodges have bird feeders where you can spot many species of hummingbirds.
+    price: Free to visit the village; guided quetzal tours and lodges cost extra.
+    kids: Very good for families. Nights are cold, so pick a lodge with heating or a fireplace.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-nacional-tapanti
+  name: Parque Nacional Tapantí
+  categories:
+  - explore
+  lat: 9.7603
+  lng: -83.7844
+  from_home: daytrip
+  walk_time:
+  drive_time: 1.5 hrs
+  distance:
+  landscape:
+  - forest
+  - waterfall
+  - lake_river
+  activities:
+  - hiking
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Tapanti
+  en:
+    text: 'One of the rainiest places in Costa Rica: lush cloud and rainforest with rivers, waterfalls and more than 400 bird
+      species. Tickets are sold only online with a reservation.'
+    price: Approx. €9 per adult, €4 for kids 2–12; free under 2.
+    kids: Short, mostly easy trails along the river; you can see the waterfall from a viewpoint. It's easy to combine with
+      the Orosí Valley (colonial church, hot springs, the Ujarrás ruins).
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: bagaces-llanos-de-cortes
+  name: Bagaces (Llanos de Cortés)
+  categories:
+  - explore
+  lat: 10.5243
+  lng: -85.2986
+  from_home: country
+  walk_time:
+  drive_time: 3.5 hrs
+  distance:
+  landscape:
+  - waterfall
+  activities:
+  - swimming
+  - boat
+  - hot_springs
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Bagaces+Guanacaste
+  en:
+    text: 'A quiet town and a good base for nearby highlights. The best is the Llanos de Cortés waterfall, about 12 m high,
+      with a warm pool at its base. Also nearby: boat tours through the wetlands of Palo Verde National Park (crocodiles,
+      birds) and the hot springs at Miravalles volcano.'
+    price: 'Llanos de Cortés: approx. €6 for adults, €3.50 for ages 7–12, free under 7.'
+    kids: 'Llanos de Cortés is excellent for kids: only a 5–10 minute walk down about 60–70 steps, plus a small sandy beach.
+      The Palo Verde boat tour is also very family-friendly.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: laguna-de-arenal
+  name: Laguna de Arenal
+  categories:
+  - explore
+  lat: 10.4912
+  lng: -84.8332
+  from_home: country
+  walk_time:
+  drive_time: 3–4 hrs
+  distance:
+  landscape:
+  - lake_river
+  - volcano
+  activities:
+  - boat
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Laguna+de+Arenal
+  en:
+    text: Costa Rica's largest lake, framed by green hills with Arenal volcano at its eastern end. The scenic drive around
+      the lake passes villages, cafés and viewpoints, and the western end is a top spot for windsurfing and kitesurfing.
+    price:
+    kids: 'Relaxed road trip with kids. Tip: the "jeep-boat-jeep" transfer between La Fortuna and Monteverde crosses the lake
+      by boat.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: la-fortuna
+  name: La Fortuna
+  categories:
+  - explore
+  - food
+  lat: 10.4717
+  lng: -84.6444
+  from_home: country
+  walk_time:
+  drive_time: 3 hrs
+  distance:
+  landscape:
+  - volcano
+  - waterfall
+  - forest
+  activities:
+  - hot_springs
+  - hiking
+  - swimming
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 0
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=La+Fortuna+Costa+Rica
+  en:
+    text: 'The lively tourist town at the foot of Arenal volcano. Highlights include hot springs, hanging bridges, easy trails
+      across old lava fields in the national park, and the 70 m La Fortuna waterfall with 530 steps down to a swimming pool.
+      Special Treat: Tabacón Thermal Resort – Day Pass: the most famous hot springs in Costa Rica, day pass around €99 per
+      adult, reserve in advance!'
+    price:
+    kids: 'Very family-friendly: many hot springs have kids'' pools and waterslides, and the hanging bridges are a highlight.'
+  de:
+    text:
+    price:
+    kids:
+  note: 'Wasserfall: 530 Stufen'
+- id: tabacon-thermal-resort-tagespass
+  name: Tabacón Thermal Resort (Tagespass)
+  categories:
+  - explore
+  lat: 10.492
+  lng: -84.7224
+  from_home: country
+  walk_time:
+  drive_time: 3 hrs
+  distance:
+  landscape:
+  - volcano
+  - forest
+  activities:
+  - hot_springs
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 3
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Tabacon+Thermal+Resort
+  en:
+    text: 'The most famous hot springs in Costa Rica: a river of naturally heated water running through lush gardens at the
+      foot of Arenal volcano, with many pools and waterfalls. A day pass gives you access to the pools and gardens; reserve
+      in advance.'
+    price: Day pass approx. €99 per adult, approx. €47 for kids; with a meal approx. €158 / €77; under 6 free.
+    kids: 'Very kid-friendly: warm, shallow pools and lots to explore.'
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: monteverde
+  name: Monteverde
+  categories:
+  - explore
+  lat: 10.2912
+  lng: -84.8136
+  from_home: country
+  walk_time:
+  drive_time: 3.5 hrs
+  distance:
+  landscape:
+  - mountains
+  - forest
+  activities:
+  - hiking
+  - wildlife
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 2
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: true
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Monteverde+Costa+Rica
+  en:
+    text: A cool, misty cloud forest region at about 1,400 m, with several reserves, hanging bridges, ziplines, night walks,
+      and coffee and chocolate tours.
+    price: Reserve entry approx. €22 per adult, €11 for kids 6–12.
+    kids: 'Great for families: the Hummingbird Café at the reserve entrance, guided night walks, the butterfly garden and
+      the frog pond are all perfect for small kids. Ziplines have minimum ages.'
+  de:
+    text:
+    price:
+    kids:
+  note: ca. 22 € (26 $), Kinder 6–12 ca. 11 €
+- id: rio-celeste-volcan-tenorio
+  name: Río Celeste & Volcán Tenorio
+  categories:
+  - explore
+  lat: 10.7158
+  lng: -84.9873
+  from_home: country
+  walk_time:
+  drive_time: 3.5–4 hrs
+  distance:
+  landscape:
+  - waterfall
+  - lake_river
+  - forest
+  activities:
+  - hiking
+  - swimming
+  effort: moderate
+  kids: limited
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Volcan+Tenorio
+  en:
+    text: A sky-blue river and waterfall in the rainforest, reached on a 7 km round-trip trail. Tickets must be booked via
+      SINAC.
+    price: Approx. €12 per adult, €5 for kids (incl. tax).
+    kids: No strollers allowed and the trail is often muddy. The free swimming spot by the bridge outside the park is great
+      for kids.
+  de:
+    text:
+    price:
+    kids:
+  note: Keine Kinderwagen
+- id: refugio-cano-negro
+  name: Refugio Caño Negro
+  categories:
+  - explore
+  lat: 10.8923
+  lng: -84.7865
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - lake_river
+  activities:
+  - boat
+  - wildlife
+  effort: easy
+  kids: good
+  price:
+    type: entry
+    level: 3
+  indoor: 'no'
+  closed: []
+  closed_unsure: false
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Refugio+Cano+Negro
+  en:
+    text: A vast wetland near the Nicaraguan border, explored by boat. You'll see birds, monkeys, sloths and caimans along
+      the Río Frío.
+    price: Day tours from La Fortuna approx. €80–85 per adult.
+    kids: Lots of wildlife without walking, but it's a long day.
+  de:
+    text:
+    price:
+    kids:
+  note:
+- id: parque-nacional-rincon-de-la-vieja
+  name: Parque Nacional Rincón de la Vieja
+  categories:
+  - explore
+  lat: 10.785
+  lng: -85.35
+  from_home: country
+  walk_time:
+  drive_time: 4.5 hrs
+  distance:
+  landscape:
+  - volcano
+  activities:
+  - hiking
+  effort: easy
+  kids: great
+  price:
+    type: entry
+    level: 1
+  indoor: 'no'
+  closed:
+  - mon
+  closed_unsure: true
+  tip: false
+  visit_hours: 2.5
+  link: https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Rincon+de+la+Vieja+Las+Pailas
+  en:
+    text: A volcanic park with bubbling mud pots and steaming vents along an easy 3.5 km loop trail. Usually closed on Mondays
+      – check before you go.
+    price: Approx. €15 per adult, €5 for kids aged 2–12; card only.
+    kids: Bubbling mud is a huge hit with kids.
+  de:
+    text:
+    price:
+    kids:
+  note:

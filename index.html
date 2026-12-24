@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Costa Rica Travel Tips</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦥</text></svg>">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" data-go="start">🦥 <span data-t="title"></span></a>
+  <nav class="topnav">
+    <button class="link" data-go="practical" data-t="nav_practical"></button>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="de">DE</button><button data-lang="en">EN</button>
+    </div>
+  </nav>
+</header>
+
+<main id="app">
+  <!-- START -->
+  <section id="view-start" class="view">
+    <div class="hero">
+      <h1 data-t="title"></h1>
+      <p data-t="welcome"></p>
+    </div>
+
+    <div class="q">
+      <h2><span class="num">1</span> <span data-t="q1"></span></h2>
+      <div class="opts" id="start-opts"></div>
+      <div id="addr-box" class="addr" hidden>
+        <input id="addr-input" type="text" autocomplete="off">
+        <button id="addr-search" class="btn small" data-t="search"></button>
+        <div id="addr-results"></div>
+      </div>
+      <p id="start-status" class="status"></p>
+      <h3 data-t="q1b"></h3>
+      <div class="opts" id="dist-opts"></div>
+    </div>
+
+    <div class="q">
+      <h2><span class="num">2</span> <span data-t="q2"></span></h2>
+      <p class="hint" data-t="multi"></p>
+      <div class="tiles" id="cat-tiles"></div>
+      <button class="tile wide special" data-go="daytrip"><span class="ic">✨</span><b data-t="daytrip"></b><small data-t="daytrip_d"></small></button>
+    </div>
+
+    <div class="q">
+      <h2><span class="num">3</span> <span data-t="q3"></span></h2>
+      <div class="opts" id="kids-opts"></div>
+    </div>
+
+    <button class="btn big" id="go-results" data-t="show"></button>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="view-results" class="view" hidden>
+    <div class="res-head">
+      <button class="link" data-go="start">← <span data-t="back"></span></button>
+      <div class="seg" id="mode-seg">
+        <button data-mode="list" data-t="list"></button><button data-mode="map" data-t="map"></button>
+      </div>
+    </div>
+    <details class="filters" id="filters">
+      <summary data-t="refine"></summary>
+      <div id="filter-body"></div>
+    </details>
+    <div id="notice"></div>
+    <p class="count" id="count"></p>
+    <div id="list"></div>
+    <div id="map" class="map" hidden></div>
+  </section>
+
+  <!-- DAY TRIP -->
+  <section id="view-daytrip" class="view" hidden>
+    <div class="res-head"><button class="link" data-go="start">← <span data-t="back"></span></button></div>
+    <h1 data-t="daytrip"></h1>
+    <p data-t="daytrip_intro"></p>
+    <div id="dt-form"></div>
+    <button class="btn big" id="dt-go" data-t="dt_make"></button>
+    <div id="dt-result"></div>
+  </section>
+
+  <!-- PRACTICAL -->
+  <section id="view-practical" class="view" hidden>
+    <div class="res-head"><button class="link" data-go="start">← <span data-t="back"></span></button></div>
+    <div id="practical"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span data-t="footer"></span> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+</footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/js-yaml.min.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
