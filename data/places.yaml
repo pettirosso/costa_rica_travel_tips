@@ -48,9 +48,10 @@
     price: Free entry.
     kids: Not much for kids – a small history museum, but quick, free and right around the corner.
   de:
-    text:
-    price:
-    kids:
+    text: Das ehemalige Wohnhaus von Präsident Calderón Guardia (1940–44), heute ein kleines Museum über sein Leben und seine
+      Sozialreformen, dazu wechselnde Kunstausstellungen. Montag bis Samstag geöffnet, sonntags geschlossen.
+    price: Eintritt frei.
+    kids: Für Kinder nicht viel dabei – ein kleines Geschichtsmuseum, aber schnell, kostenlos und gleich um die Ecke.
   note: Mo–Sa geöffnet
 - id: parque-francia
   name: Parque Francia
@@ -84,9 +85,10 @@
     price:
     kids: Good for a quick run-around and fresh air close to home.
   de:
-    text:
+    text: Ein kleiner, grüner Quartierspark mitten in Barrio Escalante, umgeben von Cafés und Restaurants. Schön für eine
+      kurze Pause.
     price:
-    kids:
+    kids: Gut zum kurzen Austoben und Luftschnappen nah an zu Hause.
   note:
 - id: centro-cultural-de-espana
   name: Centro Cultural de España
@@ -121,9 +123,11 @@
     price: Exhibitions are usually free; some concerts and workshops are paid.
     kids: 'Check the program: there are regular family and children''s activities.'
   de:
-    text:
-    price:
-    kids:
+    text: Das spanische Kulturzentrum an der Calle 31 in Escalante mit Kunstausstellungen, Konzerten, Filmen, Vorträgen und
+      Workshops. Ein lebendiger Treffpunkt der Kunstszene und Teil der Art City Tour. Montag bis Samstag geöffnet, sonntags
+      geschlossen.
+    price: Ausstellungen meist kostenlos; manche Konzerte und Workshops kosten Eintritt.
+    kids: 'Programm checken: Es gibt regelmäßig Angebote für Familien und Kinder.'
   note: Konzerte/Workshops teils kostenpflichtig
 - id: antigua-aduana
   name: Antigua Aduana
@@ -157,9 +161,11 @@
     price: Depends on the event; many fairs are free or charge a small fee.
     kids: Great when there's a family-friendly fair on; otherwise there's not much to see.
   de:
-    text:
-    price:
-    kids:
+    text: Das alte Zollhaus aus dem späten 19. Jahrhundert, ein beeindruckender Backsteinbau, den heute das Kulturministerium
+      als Veranstaltungsort nutzt. Hier finden regelmäßig Messen und Festivals statt, etwa Schokoladen- und Eismessen, Märkte
+      und Konzerte; dazu gehört das Nebengebäude Casa del Cuño.
+    price: Je nach Veranstaltung; viele Messen sind kostenlos oder kosten wenig.
+    kids: Toll, wenn gerade eine familienfreundliche Messe läuft; sonst gibt es wenig zu sehen.
   note: Nur bei Veranstaltungen interessant – evtl. Hinweis „Programm prüfen“
 - id: centro-nacional-de-la-cultura-cenac
   name: Centro Nacional de la Cultura (CENAC)
@@ -192,9 +198,10 @@
     price: Free to walk around the courtyards.
     kids: The quiet courtyards are a safe place for little ones to roam.
   de:
-    text:
-    price:
-    kids:
+    text: Eine ehemalige staatliche Schnapsfabrik aus dem 19. Jahrhundert, heute Sitz des Kulturministeriums mit Theatern
+      und Galerien. Die offenen Innenhöfe und die historische Architektur machen sie zu einer ruhigen Oase in der Stadt.
+    price: Die Innenhöfe kann man kostenlos besichtigen.
+    kids: In den ruhigen Innenhöfen können Kleine sicher herumlaufen.
   note:
 - id: museo-de-arte-y-diseno-contemporaneo-mad
   name: Museo de Arte y Diseño Contemporáneo (MADC)
@@ -229,9 +236,10 @@
     price: Approx. €3.50 per adult; free under 6.
     kids: Mostly for adults; depends on the current exhibition.
   de:
-    text:
-    price:
-    kids:
+    text: Das wichtigste Museum für zeitgenössische Kunst und Design aus Zentralamerika, im CENAC untergebracht. Die Ausstellungen
+      wechseln regelmäßig. Sonntags und montags geschlossen.
+    price: Ca. 3,50 € pro Erwachsenem; unter 6 Jahren frei.
+    kids: Eher für Erwachsene; hängt von der aktuellen Ausstellung ab.
   note:
 - id: museo-nacional-de-costa-rica
   name: Museo Nacional de Costa Rica
@@ -267,9 +275,11 @@
     price: Approx. €10 per foreign adult; free under 12.
     kids: 'Very kid-friendly: the butterfly garden at the entrance is a highlight.'
   de:
-    text:
-    price:
-    kids:
+    text: Untergebracht in der Festung Bellavista, an der man noch Einschusslöcher aus dem Bürgerkrieg von 1948 sieht. Das
+      Museum zeigt Naturgeschichte, präkolumbische Kulturen und Landesgeschichte, dazu präkolumbische Steinkugeln und Ausblick
+      über die Stadt von den Türmen. Montags geschlossen.
+    price: Ca. 10 € pro ausländischem Erwachsenen; unter 12 Jahren frei.
+    kids: 'Sehr kinderfreundlich: Der Schmetterlingsgarten am Eingang ist das Highlight.'
   note: Schmetterlingsgarten
 - id: parque-nacional
   name: Parque Nacional
@@ -303,9 +313,10 @@
     price:
     kids: Paths and lawns for a stroll with a stroller; little play equipment.
   de:
-    text:
+    text: Ein zentraler grüner Park mit dem Nationaldenkmal, das an den Sieg von 1856 über die Freischärler von William Walker
+      erinnert. Parlament und Nationalbibliothek liegen gleich nebenan.
     price:
-    kids:
+    kids: Wege und Wiesen für einen Spaziergang mit Kinderwagen; kaum Spielgeräte.
   note:
 - id: plaza-de-la-democracia
   name: Plaza de la Democracia
@@ -339,9 +350,10 @@
     price:
     kids: Open space with steps to climb; easy to combine with the National Museum and the Jade Museum.
   de:
-    text:
+    text: Ein großer, offener Platz mit Terrassenstufen zwischen Nationalmuseum und Parlament. Am Rand verkaufen Kunsthandwerksstände
+      Souvenirs.
     price:
-    kids:
+    kids: Viel Platz und Stufen zum Klettern; gut kombinierbar mit Nationalmuseum und Jademuseum.
   note: Kunsthandwerksstände
 - id: museo-del-jade
   name: Museo del Jade
@@ -374,9 +386,10 @@
     price: Approx. €14 per adult; approx. €2 for kids 6–12; free under 6.
     kids: Stroller-accessible; works best as a short visit with older kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein modernes Museum mit einer der größten Sammlungen präkolumbischer Jade in Amerika, dazu Keramik und Steinarbeiten.
+      Ein heller, großzügiger Bau an der Plaza de la Democracia.
+    price: Ca. 14 € pro Erwachsenem; ca. 2 € für Kinder von 6–12; unter 6 Jahren frei.
+    kids: Kinderwagentauglich; mit älteren Kindern am besten als kurzer Besuch.
   note:
 - id: castillo-azul-museo-de-la-democracia
   name: 'Castillo Azul: Museo de la Democracia'
@@ -409,9 +422,10 @@
     price: Guided visits are usually free.
     kids: Not really kid-friendly – a museum about politics; the blue "castle" is fun to look at from outside.
   de:
-    text:
-    price:
-    kids:
+    text: Eine auffällige blaue historische Villa, einst Präsidentenresidenz, heute Teil des Parlaments und Museum zur Demokratie
+      in Costa Rica.
+    price: Führungen sind meist kostenlos.
+    kids: Nicht wirklich kinderfreundlich – ein Museum über Politik; das blaue „Schloss“ sieht von außen aber lustig aus.
   note:
 - id: campus-ucr
   name: Campus UCR
@@ -446,9 +460,10 @@
     price:
     kids: Lots of space to run and picnic, and kids love spotting the sloths.
   de:
-    text:
+    text: Der Hauptcampus der größten Universität des Landes mit großen Rasenflächen, alten Bäumen (mit Faultieren!) und lebendiger
+      Studentenatmosphäre. Es gibt auch ein Insektenmuseum. Rundherum Cafés und Studentenleben in San Pedro.
     price:
-    kids:
+    kids: Viel Platz zum Rennen und Picknicken, und Kinder lieben es, Faultiere zu entdecken.
   note: Faultiere
 - id: teatro-nacional-de-costa-rica
   name: Teatro Nacional de Costa Rica
@@ -482,9 +497,10 @@
     price: Visit approx. €6–7 per adult; free under 12. Performances are priced separately.
     kids: A short visit or a treat at the café works; check for family performances.
   de:
-    text:
-    price:
-    kids:
+    text: Das prächtigste Gebäude des Landes, eröffnet 1897, mit Marmortreppen, Blattgold und berühmten Deckengemälden. Tagsüber
+      gibt es Führungen, und das Café ist ein schöner Zwischenstopp.
+    price: Besichtigung ca. 6–7 € pro Erwachsenem; unter 12 Jahren frei. Vorstellungen kosten extra.
+    kids: Ein kurzer Besuch oder etwas Süßes im Café geht gut; nach Familienvorstellungen schauen.
   note: Café im Theater; Ruhetag unklar – vorher prüfen
 - id: museo-del-oro-precolombino
   name: Museo del Oro Precolombino
@@ -517,9 +533,10 @@
     price: Approx. €18 per foreign adult; free under 12.
     kids: The shiny gold animals fascinate kids; keep the visit short.
   de:
-    text:
-    price:
-    kids:
+    text: Ein unterirdisches Museum unter der Plaza de la Cultura, betrieben von der Zentralbank, mit einer großen Sammlung
+      präkolumbischer Goldobjekte. Im selben Komplex gibt es ein Münzmuseum. Täglich geöffnet.
+    price: Ca. 18 € pro ausländischem Erwachsenen; unter 12 Jahren frei.
+    kids: Die glänzenden Goldtiere faszinieren Kinder; den Besuch kurz halten.
   note: ca. 18 € (₡9.795), täglich geöffnet
 - id: chieton-moren
   name: Chietón Morén
@@ -553,9 +570,10 @@
     price: Free entry.
     kids: Colorful masks and handmade animal figures interest kids. Combine with the National Museum.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Fair-Trade-Laden und kleines Museum zu den indigenen Völkern Costa Ricas, gleich südlich des Nationalmuseums.
+      Jedes Stück – Masken, Textilien, Schnitzereien, Schmuck – ist handgemacht und mit Namen und Gemeinde der Künstler beschriftet.
+    price: Eintritt frei.
+    kids: Die bunten Masken und handgemachten Tierfiguren interessieren Kinder. Gut mit dem Nationalmuseum zu kombinieren.
   note:
 - id: arteria
   name: Arteria
@@ -589,9 +607,10 @@
     price:
     kids: Not a kids' destination – a quick shopping stop.
   de:
-    text:
+    text: Ein Designladen mit originellen costa-ricanischen Geschenken, Drucken und T-Shirts mit witzigen lokalen Motiven
+      (viele Witze auf Spanisch). Ganz anders als die üblichen Souvenirläden. Nur werktags geöffnet.
     price:
-    kids:
+    kids: Kein Ziel für Kinder – ein kurzer Einkaufsstopp.
   note:
 - id: mercado-municipal-de-artesanias
   name: Mercado Municipal de Artesanías
@@ -623,9 +642,11 @@
     price:
     kids: Kids like the wooden toys and animals, but it can get hectic.
   de:
-    text:
+    text: 'Ein großer Kunsthandwerksmarkt gegenüber dem Parque de las Garantías Sociales mit Dutzenden Ständen: Souvenirs,
+      Bilder, Holzschnitzereien und Hängematten. Täglich geöffnet, auch an Feiertagen. Handeln ist üblich, manche Verkäufer
+      sind aufdringlich.'
     price:
-    kids:
+    kids: Kinder mögen das Holzspielzeug und die Tierfiguren, es kann aber hektisch werden.
   note:
 - id: pura-vida-souvenir
   name: Pura Vida Souvenir
@@ -657,9 +678,10 @@
     price:
     kids: Not a kids' destination – a quick shopping stop.
   de:
-    text:
+    text: Ein Souvenirladen in der Innenstadt, nah am Teatro Nacional und am Goldmuseum. Klassische Mitbringsel wie T-Shirts,
+      Magnete und Kunsthandwerk.
     price:
-    kids:
+    kids: Kein Ziel für Kinder – ein kurzer Einkaufsstopp.
   note:
 - id: skate-world
   name: Skate World
@@ -692,9 +714,10 @@
     price: Cheap entry including skate rental
     kids: Very kid-friendly
   de:
-    text:
-    price:
-    kids:
+    text: Eine Rollschuhbahn gleich nördlich von Escalante, mit Snackbar und Musik, manchmal mit DJ. Täglich von 10 bis 22
+      Uhr geöffnet.
+    price: Günstiger Eintritt inklusive Rollschuhverleih.
+    kids: Sehr kinderfreundlich.
   note: Ab ca. 3 Jahren
 - id: mercado-central
   name: Mercado Central
@@ -729,9 +752,10 @@
     price:
     kids: Busy and narrow – a carrier works better than a stroller; the ice cream at Lolo Mora's is a hit.
   de:
-    text:
+    text: Der historische Zentralmarkt von San José seit 1880, ein Labyrinth aus Ständen mit Obst, Gewürzen, Kunsthandwerk
+      und kleinen „Sodas“ mit einheimischem Essen. Berühmt für sein traditionelles Eis.
     price:
-    kids:
+    kids: Voll und eng – Trage statt Kinderwagen; das Eis bei Lolo Mora ist ein Hit.
   note:
 - id: museo-de-los-ninos
   name: Museo de los Niños
@@ -766,9 +790,10 @@
     price: Approx. €6 from age 15, approx. €5 for kids; buy tickets online in advance.
     kids: Top pick for kids; some exhibits are worn, but it's still worth it.
   de:
-    text:
-    price:
-    kids:
+    text: Ein riesiges interaktives Kindermuseum in einem burgartigen ehemaligen Gefängnis, mit Themenräumen zu Wissenschaft,
+      Weltall, Dinosauriern und Costa Rica. Hier verbringt man leicht einen halben Tag. Montags geschlossen.
+    price: Ca. 6 € ab 15 Jahren, ca. 5 € für Kinder; Tickets vorab online kaufen.
+    kids: Top für Kinder; manche Stationen sind abgenutzt, es lohnt sich trotzdem.
   note:
 - id: centro-multicultural-botica-solera
   name: Centro Multicultural Botica Solera
@@ -803,9 +828,10 @@
     price: Free entry.
     kids: Not really kid-friendly; the surrounding area is not pleasant either.
   de:
-    text:
-    price:
-    kids:
+    text: Ein schön restauriertes historisches Apothekengebäude, heute ein städtisches Kulturzentrum mit Ausstellungen. Nur
+      werktags geöffnet. Die Umgebung ist nicht sehr angenehm.
+    price: Eintritt frei.
+    kids: Nicht wirklich kinderfreundlich; auch die Umgebung ist nicht schön.
   note:
 - id: parque-arca-de-noe
   name: Parque Arca de Noé
@@ -840,9 +866,10 @@
     price: Approx. €6–7 per person.
     kids: Very kid-friendly and affordable; you can see the animals in about an hour.
   de:
-    text:
-    price:
-    kids:
+    text: Ein kleiner kirchlicher Tierpark mit Becken und einfachen Kirmes-Fahrgeschäften. Der Erlös unterstützt bedürftige
+      Kinder. Montags geschlossen.
+    price: Ca. 6–7 € pro Person.
+    kids: Sehr kinderfreundlich und günstig; die Tiere sieht man in etwa einer Stunde.
   note:
 - id: parque-del-este
   name: Parque del Este
@@ -877,9 +904,10 @@
     price:
     kids: Great for a picnic, playgrounds and nature walks.
   de:
-    text:
+    text: Ein großer, bewaldeter Park am Hang über San Rafael de Montes de Oca, mit Wegen, Grünflächen und Picknickplätzen.
+      Kühler und ruhiger als die Innenstadt.
     price:
-    kids:
+    kids: Super für Picknick, Spielplätze und kleine Naturspaziergänge.
   note:
 - id: parque-la-sabana
   name: Parque La Sabana
@@ -913,9 +941,10 @@
     price:
     kids: Lots of space, playgrounds and ducks at the lake.
   de:
-    text:
+    text: Der größte Stadtpark von San José, auf dem Gelände des alten Flughafens, mit See, Sportplätzen und Nationalstadion.
+      Am Wochenende voller Familien.
     price:
-    kids:
+    kids: Viel Platz, Spielplätze und Enten am See.
   note:
 - id: museo-de-arte-costarricense
   name: Museo de Arte Costarricense
@@ -949,9 +978,10 @@
     price: Free entry, including the sculpture garden.
     kids: The garden is nice for kids; combine with a visit to La Sabana Park.
   de:
-    text:
-    price:
-    kids:
+    text: 'Costa-ricanische Kunst vom 19. Jahrhundert bis heute im ehemaligen Flughafenterminal. Highlight: der Salón Dorado
+      mit seinem vergoldeten Relief zur Landesgeschichte. Montags geschlossen.'
+    price: Eintritt frei, auch in den Skulpturengarten.
+    kids: Der Garten ist schön für Kinder; gut mit dem Sabana-Park zu kombinieren.
   note:
 - id: museo-de-ciencias-naturales-la-salle
   name: Museo de Ciencias Naturales La Salle
@@ -986,9 +1016,10 @@
     price: Approx. €5 per adult, approx. €3.50 for kids 2–12.
     kids: Animal fans will love it.
   de:
-    text:
-    price:
-    kids:
+    text: Ein klassisches Naturkundemuseum mit einer riesigen Sammlung präparierter Tiere, Fossilien, Mineralien und Muscheln.
+      Etwas altmodisch, aber beeindruckend groß. Montags geschlossen.
+    price: Ca. 5 € pro Erwachsenem, ca. 3,50 € für Kinder von 2–12.
+    kids: Tierfans werden es lieben.
   note:
 - id: flea-market-mercado-mayoreo
   name: Flea Market (Mercado Mayoreo)
@@ -1027,9 +1058,11 @@
     price:
     kids: Kids enjoy the fruit stalls, but it gets crowded – go early and bring a carrier.
   de:
-    text:
+    text: Ein großer Wochenendmarkt in der Großmarkthalle neben der Stadtverwaltung, Samstag und Sonntag von 7 bis 13 Uhr.
+      Eine bunte Mischung aus tropischem Obst, Alltagswaren und Secondhand-Funden zu niedrigen Preisen – ein echtes lokales
+      Erlebnis.
     price:
-    kids:
+    kids: Kinder mögen die Obststände, es wird aber voll – früh hingehen und eine Trage mitnehmen.
   note: Nur Sa/So 7–13 Uhr
 - id: spirogyra-butterfly-garden
   name: Spirogyra Butterfly Garden
@@ -1063,9 +1096,10 @@
     price: Approx. €6–7 per person.
     kids: Great for kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein kleiner, eingenetzter Schmetterlingsgarten mitten in der Stadt mit vielen Arten und bunten Blumen. Ein steiler
+      Pfad dahinter führt hinunter zu einem Fluss.
+    price: Ca. 6–7 € pro Person.
+    kids: Toll für Kinder.
   note:
 - id: feria-verde-de-aranjuez
   name: Feria Verde de Aranjuez
@@ -1105,9 +1139,10 @@
     price:
     kids: Very family-friendly; lots of kids, often music.
   de:
-    text:
+    text: Ein Bio-Bauernmarkt in Barrio Aranjuez am Samstagvormittag mit regionalen Produkten, Essensständen und entspannter
+      Nachbarschaftsatmosphäre. Gut zum Frühstücken und für frisches Obst.
     price:
-    kids:
+    kids: Sehr familienfreundlich; viele Kinder, oft Musik.
   note: Nur Sa vormittags
 - id: teatro-de-bolsillo
   name: Teatro de Bolsillo
@@ -1140,9 +1175,10 @@
     price: Tickets vary by show.
     kids: Check the program for puppet or children's shows.
   de:
-    text:
-    price:
-    kids:
+    text: Ein winziges unabhängiges Theater mit intimer Atmosphäre, mit Theater, Tanz und Puppenspiel. Es gibt auch Theaterworkshops
+      für Kinder.
+    price: Preise je nach Vorstellung.
+    kids: Im Programm nach Puppen- oder Kindertheater schauen.
   note: Preis je nach Vorstellung
 - id: parque-la-libertad
   name: Parque La Libertad
@@ -1175,9 +1211,10 @@
     price:
     kids: Play areas and lots of room; ideal for a family picnic.
   de:
-    text:
+    text: Ein großer, gepflegter Park auf dem Gelände eines ehemaligen Zementwerks, mit Grünflächen, Wegen, einer Bühne und
+      Kulturveranstaltungen. Gute Sicherheit.
     price:
-    kids:
+    kids: Spielbereiche und viel Platz; ideal für ein Familienpicknick.
   note:
 - id: butterfly-kingdom
   name: Butterfly Kingdom
@@ -1212,9 +1249,10 @@
     price: Approx. €10 per adult incl. guided tour.
     kids: Very kid-friendly, with play areas in the restaurant section.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Schmetterlingsrefugium, in dem man die Schmetterlinge füttern und bunte Vögel sehen kann. Dazu eine kurze Führung
+      zum Lebenszyklus der Schmetterlinge, ein Wanderweg und ein Café-Restaurant.
+    price: Ca. 10 € pro Erwachsenem inklusive Führung.
+    kids: Sehr kinderfreundlich, mit Spielbereichen im Restaurant.
   note: Café-Restaurant mit Spielbereich
 - id: refugio-animal-de-costa-rica
   name: Refugio Animal de Costa Rica
@@ -1248,9 +1286,10 @@
     price: Approx. €33–39 per adult for the guided tour.
     kids: Excellent for kids, with up-close sloths.
   de:
-    text:
-    price:
-    kids:
+    text: Eine Wildtierauffangstation für Faultiere, Affen, Schlangen und Vögel. Bei den Führungen erfährt man die Geschichte
+      jedes Tieres. Möglicherweise montags geschlossen – vorher prüfen.
+    price: Ca. 33–39 € pro Erwachsenem für die Führung.
+    kids: Ausgezeichnet für Kinder, mit Faultieren aus nächster Nähe.
   note:
 - id: toucan-rescue-ranch
   name: Toucan Rescue Ranch
@@ -1284,9 +1323,10 @@
     price: Classic Ranch Tour approx. €32; Nocturnal Tour approx. €21.
     kids: Great for animal-loving kids; check the minimum age for tours when booking.
   de:
-    text:
-    price:
-    kids:
+    text: Eine bekannte Auffang- und Rehabilitationsstation für Faultiere, Tukane, Eulen und andere Wildtiere. Besuch nur
+      mit Führung und Voranmeldung. Montags geschlossen.
+    price: Classic Ranch Tour ca. 32 €; Nachttour ca. 21 €.
+    kids: Toll für tierbegeisterte Kinder; bei der Buchung das Mindestalter prüfen.
   note: Mindestalter bei Buchung prüfen
 - id: museo-de-cultura-popular
   name: Museo de Cultura Popular
@@ -1325,9 +1365,10 @@
     price: Small entrance fee
     kids: Gardens and old-style kitchen are fun; best on weekends.
   de:
-    text:
-    price:
-    kids:
+    text: Ein historisches Lehmziegel-Bauernhaus der Universidad Nacional, das das ländliche Leben in Costa Rica um 1900 zeigt.
+      Einzelbesucher sind vor allem sonntags willkommen; an anderen Tagen meist nur angemeldete Gruppen.
+    price: Kleiner Eintritt.
+    kids: Der Garten und die alte Küche machen Spaß; am besten sonntags.
   note: Einzelbesucher offenbar nur So 10–17 Uhr; Mo–Sa nur Gruppen mit Reservierung
 - id: rescate-wildlife-rescue-center
   name: Rescate Wildlife Rescue Center
@@ -1360,9 +1401,10 @@
     price: Approx. €30 per adult.
     kids: Very kid-friendly, with wide paths suitable for strollers.
   de:
-    text:
-    price:
-    kids:
+    text: Früher Zoo Ave, heute eine der größten Wildtierauffangstationen des Landes, mit vielen einheimischen Vögeln, Affen
+      und anderen Tieren in großzügigen Gehegen. Etwa 45 Minuten mit dem Auto.
+    price: Ca. 30 € pro Erwachsenem.
+    kids: Sehr kinderfreundlich, mit breiten, kinderwagentauglichen Wegen.
   note:
 - id: volcan-irazu
   name: Volcán Irazú
@@ -1395,9 +1437,10 @@
     price: Approx. €15 per adult, €5 for kids 2–12.
     kids: Short, easy paths from the parking lot; bring warm layers and go early before the clouds.
   de:
-    text:
-    price:
-    kids:
+    text: Costa Ricas höchster aktiver Vulkan (3.432 m). Man kommt fast bis an den Kraterrand, und an klaren Morgen sieht
+      man beide Ozeane. Oben ist es kalt und windig. Besuch nur mit Online-Buchung über SINAC.
+    price: Ca. 15 € pro Erwachsenem, 5 € für Kinder von 2–12.
+    kids: Kurze, leichte Wege vom Parkplatz; warme Kleidung mitnehmen und früh los, bevor die Wolken kommen.
   note: Früh fahren; online buchen
 - id: volcan-barva
   name: Volcán Barva
@@ -1431,9 +1474,10 @@
     price: Approx. €10 per adult; book online via SINAC.
     kids: Better for older kids – the trails are often muddy, so small ones need a carrier.
   de:
-    text:
-    price:
-    kids:
+    text: Teil des Nationalparks Braulio Carrillo, mit Nebelwaldwegen zu einer Kraterlagune. Die Zufahrt ist holprig, ein
+      Allradauto wird empfohlen.
+    price: Ca. 10 € pro Erwachsenem; online über SINAC buchen.
+    kids: Eher für ältere Kinder – die Wege sind oft matschig, Kleine brauchen eine Trage.
   note: 4x4 empfohlen
 - id: volcan-poas
   name: Volcán Poás
@@ -1466,9 +1510,10 @@
     price: Approx. €15 per adult, €5 for kids 2–12 (incl. tax).
     kids: Short paved path to the viewpoint; check current status and book in advance.
   de:
-    text:
-    price:
-    kids:
+    text: Einer der größten aktiven Krater der Welt, oft mit türkisfarbenem Säuresee. Bei vulkanischer Aktivität bleibt der
+      Park geschlossen. Besuch nur mit Online-Buchung über SINAC.
+    price: Ca. 15 € pro Erwachsenem, 5 € für Kinder von 2–12 (inkl. Steuer).
+    kids: Kurzer, asphaltierter Weg zum Aussichtspunkt; aktuellen Status prüfen und vorab buchen.
   note: Status vorher prüfen
 - id: sarchi
   name: Sarchí
@@ -1502,9 +1547,10 @@
     price:
     kids: 'Very kid-friendly: short visits, bright colors, a giant oxcart and a working water wheel.'
   de:
-    text:
+    text: Das kleine Bergstädtchen gilt als Hauptstadt des Kunsthandwerks in Costa Rica, vor allem für die bunt bemalten Ochsenkarren,
+      ein Nationalsymbol. Bekannt auch für geschnitzte Holzmöbel und Souvenirs.
     price:
-    kids:
+    kids: 'Sehr kinderfreundlich: kurze Wege, knallige Farben, ein riesiger Ochsenkarren und ein funktionierendes Wasserrad.'
   note:
 - id: catarata-del-toro
   name: Catarata del Toro
@@ -1541,9 +1587,11 @@
     price: Approx. €13 per person, or €21 with the Blue Falls combo.
     kids: The viewpoint at the top and the hummingbird garden are easy and worth it with small kids.
   de:
-    text:
-    price:
-    kids:
+    text: Mit rund 82 m einer der höchsten Wasserfälle Costa Ricas, der in einen erloschenen Vulkankrater stürzt. Auf einem
+      privaten Reservat mit Wegen, Kolibrigarten und Restaurant. Der Abstieg zum Fuß des Falls ist hin und zurück etwa 3 km
+      mit fast 400 Stufen. Sonntags geschlossen.
+    price: Ca. 13 € pro Person, oder 21 € im Kombiticket mit den Blue Falls.
+    kids: Aussichtspunkt oben und Kolibrigarten sind leicht und lohnen sich auch mit kleinen Kindern.
   note: Aussichtspunkt gemütlich, Abstieg sportlich
 - id: la-paz-waterfall-gardens
   name: La Paz Waterfall Gardens
@@ -1579,9 +1627,11 @@
     price: Approx. €55 per adult, €39 for kids 3–12 (incl. tax); free under 3.
     kids: 'One of the best family outings near San José: lots of animals in a compact area, and the shuttle saves tired legs.'
   de:
-    text:
-    price:
-    kids:
+    text: Ein privater Naturpark an den Hängen des Poás mit fünf Wasserfällen und dem größten Tierrefugium des Landes mit
+      über 100 Arten. Ein Weg führt an allen fünf Wasserfällen vorbei, und am Ende bringt ein kostenloser Shuttle dich zurück
+      zum Eingang, damit du nicht bergauf laufen musst.
+    price: Ca. 55 € pro Erwachsenem, 39 € für Kinder von 3–12 (inkl. Steuer); unter 3 Jahren frei.
+    kids: 'Einer der besten Familienausflüge rund um San José: viele Tiere auf kleinem Raum, und der Shuttle schont müde Beine.'
   note:
 - id: bajos-del-toro
   name: Bajos del Toro
@@ -1618,9 +1668,11 @@
     price: Blue Falls approx. €13 per adult; combo with Catarata del Toro approx. €21
     kids: Good for older kids who can walk; the water is very cold
   de:
-    text:
-    price:
-    kids:
+    text: 'Ein winziges Bauerndorf auf der Rückseite des Poás, bekannt als Costa Ricas „Land der Wasserfälle“. Neben der Catarata
+      del Toro gibt es die Blue Falls (Cataratas Las Gemelas): himmelblaue Wasserfälle und ein ruhiges blaues Becken zum Baden.
+      Sonntags geschlossen. Eine Freundin hat hier ein Airbnb und bietet auch Führungen in der Region an.'
+    price: Blue Falls ca. 13 € pro Erwachsenem; Kombiticket mit der Catarata del Toro ca. 21 €.
+    kids: Gut für ältere Kinder, die gut laufen können; das Wasser ist sehr kalt.
   note: Blue Falls sonntags zu; Wasser sehr kalt
 - id: franco-escalante
   name: Franco Escalante
@@ -1651,9 +1703,10 @@
     price:
     kids: Relaxed and family-friendly; good for breakfast with kids.
   de:
-    text:
+    text: Beliebtes Ganztagscafé mit hervorragendem Kaffee, Gebäck und Brunch, dazu ein grüner, überdachter Innenhof. Am Wochenende
+      oft voll.
     price:
-    kids:
+    kids: Entspannt und familienfreundlich; gut fürs Frühstück mit Kindern.
   note:
 - id: mozza-pasta-pizza
   name: Mozza Pasta Pizza
@@ -1685,9 +1738,10 @@
     price:
     kids: Pizza works for kids; easy early dinner.
   de:
-    text:
+    text: Hausgemachte Pizza und frische Pasta, auch glutenfrei und laktosefrei. Klein und unkompliziert. Mittwoch bis Sonntag
+      geöffnet.
     price:
-    kids:
+    kids: Pizza geht bei Kindern immer; gut für ein frühes Abendessen.
   note:
 - id: vinoteca-3396
   name: Vinoteca 3396
@@ -1720,9 +1774,10 @@
     price:
     kids: Not kid-friendly – an evening wine bar.
   de:
-    text:
+    text: Gemütliche Weinbar in einem Wohnhaus mit ungewöhnlich guter Weinkarte, kreativen Cocktails und kleinen Gerichten.
+      Nur abends, sonntags und montags geschlossen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Weinbar am Abend.
   note:
 - id: pintacafe
   name: Pintacafé
@@ -1756,9 +1811,10 @@
     price:
     kids: Great activity for kids on a rainy afternoon.
   de:
-    text:
+    text: Ein Café, in dem man Keramik selbst bemalt; die Stücke werden extra berechnet. Der Kaffee ist Nebensache, das Malen
+      ist der Punkt.
     price:
-    kids:
+    kids: Tolle Beschäftigung für Kinder an einem verregneten Nachmittag.
   note: Keramik wird extra berechnet (bis ca. 47 €)
 - id: apotecario
   name: Apotecario
@@ -1789,9 +1845,9 @@
     price:
     kids: Better for adults – cocktail bar in the evening; lunch works with kids.
   de:
-    text:
+    text: Restaurant, Bäckerei und Cocktailbar im Speakeasy-Stil in einem, mit kreativen Gerichten und regelmäßig Livemusik.
     price:
-    kids:
+    kids: Eher für Erwachsene – abends Cocktailbar; mittags geht es mit Kindern.
   note: Spanne bis ca. 57 €
 - id: lolos
   name: Lolo’s
@@ -1825,9 +1881,10 @@
     price:
     kids: Not really kid-friendly – small and evenings only.
   de:
-    text:
+    text: 'Ein Geheimtipp an den Bahngleisen: Man klingelt, um hereinzukommen. Dünne Pizza und hausgemachte Sangria in gemütlicher
+      Atmosphäre. Nur Mittwoch bis Samstag abends geöffnet.'
     price:
-    kids:
+    kids: Nicht wirklich kinderfreundlich – klein und nur abends.
   note: Nur abends
 - id: wilk
   name: Wilk
@@ -1859,9 +1916,10 @@
     price:
     kids: Not kid-friendly in the evening – a lively craft beer bar; an early bite is fine.
   de:
-    text:
+    text: Craft-Beer-Bar gegenüber dem Fresh Market mit großer Zapfauswahl und gutem Pub-Essen wie Fish and Chips oder Tacos.
+      Am Wochenende abends lebhaft.
     price:
-    kids:
+    kids: Abends nicht kinderfreundlich – eine lebhafte Bierbar; ein früher Snack geht.
   note:
 - id: soberanos-brewers-escalante
   name: Soberanos Brewers Escalante
@@ -1893,9 +1951,10 @@
     price:
     kids: OK for an early meal; seating is upstairs, reached by stairs.
   de:
-    text:
+    text: Lokale Brauerei mit eigenen Bieren und asiatisch angehauchter Karte (Gyoza, Bowls, Pad Thai). Die Plätze sind oben,
+      nur über eine Treppe erreichbar.
     price:
-    kids:
+    kids: Für ein frühes Essen okay; die Plätze sind oben, nur über die Treppe.
   note: Nur über Treppe
 - id: jardin-de-lolita
   name: Jardín de Lolita
@@ -1927,9 +1986,10 @@
     price:
     kids: 'Very kid-friendly: play areas and lots of choice for picky eaters.'
   de:
-    text:
+    text: Überwiegend draußen gelegene, künstlerisch gestaltete Food Hall neben der Antigua Aduana, mit vielen Ständen (Grill,
+      Ceviche, Tacos, Pizza, Burger) und mehreren Bars. Bei Einheimischen beliebt.
     price:
-    kids:
+    kids: 'Sehr kinderfreundlich: Spielbereiche und viel Auswahl für wählerische Esser.'
   note:
 - id: amasa-escalante
   name: Amasa Escalante
@@ -1961,9 +2021,10 @@
     price:
     kids: Pastries make an easy kids' treat; small space.
   de:
-    text:
+    text: Kleine Bäckerei mit Café, bekannt für Sauerteigbrot, Focaccia und Gebäck, dazu sehr guter Kaffee. Dienstag bis Samstag
+      geöffnet.
     price:
-    kids:
+    kids: Gebäck ist ein einfacher Kinderleckerbissen; wenig Platz.
   note:
 - id: cafeoteca
   name: Cafeoteca
@@ -1997,9 +2058,10 @@
     price:
     kids: 'Very kid-friendly: there''s a small play area inside and a kids'' menu.'
   de:
-    text:
+    text: Ein bekanntes Spezialitätencafé mit rund zehn sortenreinen Kaffees aus verschiedenen Regionen Costa Ricas, frisch
+      aufgebrüht (V60 usw.). Dazu gutes Frühstück und Brunch, Gebäck und Schokolade. Ab 7 Uhr geöffnet, montags geschlossen.
     price:
-    kids:
+    kids: 'Sehr kinderfreundlich: drinnen eine kleine Spielecke und ein Kindermenü.'
   note: Spielecke, Kindermenü
 - id: bless-coffee-shop
   name: Bless Coffee Shop
@@ -2030,9 +2092,11 @@
     price:
     kids: The quiet courtyard is pleasant with little ones.
   de:
-    text:
+    text: Ein recht neues, elegantes Café mit hervorragendem Filterkaffee, Brunchgerichten und Empanadas. Highlights sind
+      der Innengarten und ein ruhiger Hof hinten. Eher für Frühstück oder Kaffeepause als für Mittag- oder Abendessen. Täglich
+      geöffnet.
     price:
-    kids:
+    kids: Der ruhige Hof ist angenehm mit Kleinen.
   note:
 - id: la-buenos-aires
   name: La Buenos Aires
@@ -2063,9 +2127,10 @@
     price:
     kids: Not kid-friendly – a local bar.
   de:
-    text:
+    text: Eine alteingesessene Bar am Rand von Escalante, günstiger als die meisten Lokale in der Nähe. Gut für Bier und Snacks;
+      das Essen bekommt gemischte Bewertungen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Kneipe.
   note:
 - id: taco-taco-los-yoses
   name: Taco Taco – Los Yoses
@@ -2095,9 +2160,10 @@
     price:
     kids: Fine for a quick bite; little space for a stroller.
   de:
-    text:
+    text: Kleine, volle Taquería mit leckeren Tacos, Birria und beladenen Pommes zu fairen Preisen. Wenig Sitzplätze; gut
+      auch zum Mitnehmen.
     price:
-    kids:
+    kids: Okay für einen schnellen Happen; wenig Platz für einen Kinderwagen.
   note:
 - id: cumpanis
   name: Cumpanis
@@ -2128,9 +2194,10 @@
     price:
     kids: Calm and spacious; good for breakfast with kids.
   de:
-    text:
+    text: Helles, minimalistisches Bäckereicafé mit ausgezeichnetem Brot, Sandwiches, Gebäck und Spezialitätenkaffee. Täglich
+      ab 7 Uhr geöffnet.
     price:
-    kids:
+    kids: Ruhig und geräumig; gut fürs Frühstück mit Kindern.
   note:
 - id: rafas-bar
   name: Rafa’s Bar
@@ -2161,9 +2228,10 @@
     price:
     kids: Not kid-friendly – a bar.
   de:
-    text:
+    text: Eine klassische, günstige Bar mit Innenhof und Sport im Fernsehen, beliebt als erster Stopp vor dem Ausgehen. Einfaches,
+      günstiges Tico-Essen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Bar.
   note:
 - id: divina-providencia-taberna-tropical
   name: Divina Providencia Taberna Tropical
@@ -2196,9 +2264,10 @@
     price:
     kids: Not kid-friendly – an evening cocktail bar.
   de:
-    text:
+    text: Eine gemütliche Cocktailbar im Speakeasy-Stil östlich des Parque Nacional, mit ausgezeichneten Drinks, kleinen Gerichten
+      und DJ. Öffnet um 19 Uhr, sonntags und montags geschlossen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Cocktailbar am Abend.
   note:
 - id: el-acapulco
   name: El Acapulco
@@ -2230,9 +2299,10 @@
     price:
     kids: Not kid-friendly – an old-school bar.
   de:
-    text:
+    text: Eine urige Bar in San José, die seit Jahrzehnten unverändert scheint, mit langer Karte voller Barfood wie Ceviche
+      und Patacones. Günstig und mit viel Charakter.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine urige Bar.
   note:
 - id: club-mambo
   name: Club Mambo
@@ -2263,9 +2333,10 @@
     price:
     kids: Not kid-friendly – a nightclub.
   de:
-    text:
+    text: Ein kleiner Club in einem Hinterhof neben dem Nationalmuseum, mit Salsa-Abenden und elektronischer Musik. Termine
+      auf Instagram.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – ein Nachtclub.
   note: Termine auf Instagram
 - id: lunix-club
   name: Lunix Club
@@ -2295,9 +2366,9 @@
     price:
     kids: Not kid-friendly – a karaoke bar.
   de:
-    text:
+    text: Eine günstige Bar mit Karaoke und Veranstaltungen im Keller, neben dem Nationalmuseum und den Bahngleisen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Karaokebar.
   note:
 - id: la-casona-de-laly-alameda
   name: La Casona de Laly • Alameda
@@ -2328,9 +2399,10 @@
     price:
     kids: Family-friendly and relaxed.
   de:
-    text:
+    text: Ein Restaurant im Soda-Stil mit riesiger Karte voller costa-ricanischer Klassiker wie Casados und Reisgerichte,
+      großen Portionen und fairen Preisen.
     price:
-    kids:
+    kids: Familienfreundlich und entspannt.
   note:
 - id: el-desvan
   name: El Desván
@@ -2362,9 +2434,10 @@
     price:
     kids: The passing trains are a big hit with kids.
   de:
-    text:
+    text: Hoch bewertetes kleines Restaurant für Frühstück, Mittagessen und Burger, mit freundlichem Service und guten Preisen.
+      Morgens und am späten Nachmittag fahren direkt nebenan Züge vorbei.
     price:
-    kids:
+    kids: Die vorbeifahrenden Züge sind bei Kindern ein großer Hit.
   note: Züge fahren vorbei
 - id: heladeria-pops-barrio-chino
   name: Heladería POPS Barrio Chino
@@ -2394,9 +2467,9 @@
     price:
     kids: Ice cream break on a walk through the center.
   de:
-    text:
+    text: Eine Filiale der klassischen costa-ricanischen Eisdielenkette an der Fußgängerzone im Barrio Chino.
     price:
-    kids:
+    kids: Eispause beim Bummel durchs Zentrum.
   note:
 - id: xing-fu-tang-taiwan-no-1
   name: Xing Fu Tang (Taiwan Nº.1)
@@ -2427,9 +2500,10 @@
     price:
     kids: Kids love it, with lots of choice and fun-looking drinks.
   de:
-    text:
+    text: Ein beliebtes taiwanisches Bubble-Tea-Haus im Barrio Chino, bekannt für Milchtee mit braunem Zucker, sehr weiche
+      Tapiokaperlen und viele Sorten.
     price:
-    kids:
+    kids: Kinder lieben es – viel Auswahl und lustig aussehende Getränke.
   note:
 - id: el-balcon
   name: El Balcón
@@ -2460,9 +2534,10 @@
     price:
     kids: Not kid-friendly – a dance club.
   de:
-    text:
+    text: Ein Latino-Tanzclub mit Salsa, Merengue, Cumbia, Bolero und Swing Criollo die ganze Nacht. Eintritt; es wird voll,
+      also früh kommen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – ein Tanzclub.
   note:
 - id: cantina-la-argentina
   name: Cantina La Argentina
@@ -2493,9 +2568,10 @@
     price:
     kids: Not really kid-friendly – a cantina, but the empanadas are great to take away.
   de:
-    text:
+    text: Eine kleine, traditionelle Cantina nahe dem Kunsthandwerksmarkt mit frisch frittierten Empanadas – sehr günstig
+      und sehr lokal.
     price:
-    kids:
+    kids: Nicht wirklich kinderfreundlich – eine Cantina, aber die Empanadas sind super zum Mitnehmen.
   note: Empanadas auch zum Mitnehmen
 - id: el-buho
   name: El Búho
@@ -2527,9 +2603,10 @@
     price:
     kids: Casual and welcoming; lunch specials are easy with kids.
   de:
-    text:
+    text: Ein gemütliches vegetarisches und veganes Restaurant nahe der Universität, mit Bowls, Tacos, Wraps und günstigen
+      Mittagsmenüs. Schließt um 18 Uhr, sonntags geschlossen.
     price:
-    kids:
+    kids: Locker und einladend; die Mittagsmenüs gehen gut mit Kindern.
   note: Bis 18 Uhr
 - id: fitos-bar
   name: Fito’s Bar
@@ -2562,9 +2639,11 @@
     price:
     kids: Fine for an early lunch; turns into a loud bar in the evening.
   de:
-    text:
+    text: Eine klassische, sehr beliebte Bar in einem historischen Gebäude direkt an der Bahnlinie in San Pedro. Bekannt für
+      deftiges costa-ricanisches Barfood wie Yuca, Kochbananen mit Käse und Rondón, dazu günstiges, großes Bier. Lebhaft und
+      oft laut mit Livemusik. Täglich ab 11:30 Uhr bis spät geöffnet.
     price:
-    kids:
+    kids: Gut für ein frühes Mittagessen; abends wird es eine laute Bar.
   note:
 - id: restaurante-caribbean
   name: Restaurante Caribbean
@@ -2595,9 +2674,10 @@
     price:
     kids: Relaxed and casual; mild rice and beans work well for kids.
   de:
-    text:
+    text: Ein unscheinbares Lokal mit authentischer karibischer Küche Costa Ricas zu fairen Preisen. Von außen sieht es nach
+      wenig aus, aber Essen und herzliche Gastgeber werden hoch gelobt. Täglich ab 9 Uhr bis spät geöffnet.
     price:
-    kids:
+    kids: Entspannt und locker; mildes Rice and Beans kommt bei Kindern gut an.
   note:
 - id: amon-solar
   name: Amón Solar
@@ -2628,9 +2708,10 @@
     price:
     kids: Not kid-friendly – a bar and music venue.
   de:
-    text:
+    text: Ein altes Haus, das zu Bar und Musikbühne wurde, mit regelmäßig Jazz und Konzerten im Keller, donnerstags Salsa,
+      dazu Essen.
     price:
-    kids:
+    kids: Nicht kinderfreundlich – eine Bar mit Musikbühne.
   note:
 - id: lolo-moras-ice-cream
   name: Lolo Mora’s Ice Cream
@@ -2662,9 +2743,10 @@
     price:
     kids: A must for kids, best combined with a market visit.
   de:
-    text:
+    text: Ein legendärer Familienstand im Mercado Central, der seit 1901 traditionelles gewürztes „Helado de sorbetera“ verkauft
+      – im Grunde in einer einzigen Sorte. Sonntags geschlossen.
     price:
-    kids:
+    kids: Ein Muss für Kinder, am besten mit einem Marktbesuch kombiniert.
   note: Im Mercado Central
 - id: stella-ristorante
   name: Stella Ristorante
@@ -2694,9 +2776,9 @@
     price:
     kids: Easy to combine with a La Sabana visit.
   de:
-    text:
+    text: Ein ruhiges italienisches Restaurant nördlich des Nationalstadions mit gutem Pizzaboden, Suppen und großen Portionen.
     price:
-    kids:
+    kids: Gut mit einem Besuch im Sabana-Park zu kombinieren.
   note:
 - id: corazon-contento-pasteleria
   name: Corazón Contento Pastelería
@@ -2731,9 +2813,10 @@
     price:
     kids: Perfect treat after La Sabana.
   de:
-    text:
+    text: Eine kreative Eis- und Konditorei mit einheimischen Früchten und Gemüse, gilt als einer der besten Dessertorte der
+      Stadt. Nur Freitag bis Sonntag geöffnet.
     price:
-    kids:
+    kids: Perfekte Belohnung nach dem Sabana-Park.
   note:
 - id: la-posada-de-las-brujas
   name: La Posada de las Brujas
@@ -2765,9 +2848,10 @@
     price:
     kids: Family-friendly and spacious; good for groups.
   de:
-    text:
+    text: Ein sehr beliebtes lokales Restaurant mit costa-ricanischer Küche und Grill, guten Cocktails und herzlicher Atmosphäre.
+      Montags geschlossen.
     price:
-    kids:
+    kids: Familienfreundlich und geräumig; gut für Gruppen.
   note:
 - id: cafe-do-ceu
   name: Café do Céu
@@ -2800,9 +2884,10 @@
     price:
     kids: Warm, homey atmosphere; good for breakfast with kids.
   de:
-    text:
+    text: Ein familiengeführtes brasilianisches Café mit hausgemachtem Gebäck, Coxinhas und traditionellen Gerichten, dazu
+      ausgezeichneter Kaffee. Montags geschlossen.
     price:
-    kids:
+    kids: Warme, heimelige Atmosphäre; gut fürs Frühstück mit Kindern.
   note:
 - id: garden-cafe
   name: Garden Café
@@ -2834,9 +2919,10 @@
     price:
     kids: Lots of space and a garden to explore, great for a relaxed family outing.
   de:
-    text:
+    text: Ein ruhiges Café in einem üppigen Garten mit schöner Einrichtung und großer Karte. Dazu ein kleiner Laden mit Keramik
+      und Kunsthandwerk. Reservierung empfohlen, vor allem am Wochenende.
     price:
-    kids:
+    kids: Viel Platz und ein Garten zum Entdecken – toll für einen entspannten Familienausflug.
   note: Reservierung empfohlen
 - id: rebel-pizzeria
   name: Rebel Pizzeria
@@ -2867,9 +2953,9 @@
     price:
     kids: Pizza and a relaxed vibe make it easy with kids; good to combine with the Refugio Animal in Santa Ana.
   de:
-    text:
+    text: Eine recht neue Pizzeria mit lebhaftem, stylischem Lokal und hervorragenden Bewertungen. Montags geschlossen.
     price:
-    kids:
+    kids: Pizza und lockere Stimmung machen es mit Kindern leicht; gut kombinierbar mit dem Refugio Animal in Santa Ana.
   note:
 - id: chepecletas
   name: Chepecletas
@@ -2906,9 +2992,12 @@
       Instagram.
     kids: Daytime walks (birds, photos) work for families and kids under 12 go free; night safaris are less suitable.
   de:
-    text:
-    price:
-    kids:
+    text: 'Ein Kollektiv aus San José, das seit 2010 Stadttouren anbietet. Das Hauptformat sind thematische Spaziergänge („Safaris“):
+      zum Beispiel eine Nachttour durch Escalante, Aranjuez und Otoya mit Geschichten und Legenden dieser historischen Viertel,
+      dazu Touren durch historische Cantinas, Vogelbeobachtung in der Stadt und Fotospaziergänge mit Tipps von einer Fotografin.
+      Für Besucher gibt es außerdem eine 3–4-stündige Radtour.'
+    price: Spaziergänge ca. 10 € pro Person, Kinder unter 12 gratis. Buchung per WhatsApp unter 8849-8316 oder über Instagram.
+    kids: Tagsüber (Vögel, Fotos) gut für Familien, Kinder unter 12 gratis; die Nachtsafaris eignen sich weniger.
   note: Kinder unter 12 gratis
 - id: el-brujo-tours
   name: El Brujo Tours
@@ -2942,9 +3031,11 @@
     price: Around €35 including a snack.
     kids: Not for small kids – long, demanding hikes.
   de:
-    text:
-    price:
-    kids:
+    text: 'Ein Wanderanbieter aus San Antonio de Escazú, bekannt für geführte Touren in den Bergen von Escazú, zum Beispiel
+      eine 15 km lange, anspruchsvolle Sonnenaufgangswanderung zur Cruz de Alajuelita und zum Cerro Cedral. Beliebt ist der
+      Proviant: frisches Brot mit Käse und hausgemachtem Pesto, dazu ein Zuckerrohr-Ingwer-Getränk.'
+    price: Rund 35 € inklusive Snack.
+    kids: Nicht für kleine Kinder – lange, anstrengende Wanderungen.
   note:
 - id: a-la-montana-con-jm
   name: A la Montaña con JM
@@ -2978,9 +3069,10 @@
     price: Prices per trip on Instagram.
     kids: Mostly long day hikes; only the easy routes work with kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Anbieter, der Touren plant und Wandergruppen zu Natur- und Kulturorten in ganz Costa Rica führt. Die Wanderungen
+      sind für alle offen, die Gruppen werden nach Fitness aufgeteilt und sind meist kleiner als 20 Personen.
+    price: Preise pro Tour auf Instagram.
+    kids: Meist lange Tageswanderungen; nur die leichten Routen gehen mit Kindern.
   note: Preise auf Instagram
 - id: chepetown-chepetown
   name: Chepetown (@chepetown)
@@ -3014,9 +3106,11 @@
     price: Free.
     kids: A good source of ideas for family walks in the city.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Social-Media-Projekt auf Instagram und TikTok, das San José mit neuen Augen zeigt und in jeder Ecke der Stadt
+      nach Geschichte, Schönheit, Kultur und Gemeinschaft sucht. Die Videos verbinden historische Fakten, spontane Interviews
+      und aktuelle lokale Initiativen.
+    price: Kostenlos.
+    kids: Eine gute Ideenquelle für Familienspaziergänge in der Stadt.
   note: Instagram/TikTok, kein Ort
 - id: gam-cultural
   name: GAM Cultural
@@ -3049,9 +3143,10 @@
     price: Free to use; event prices are listed with each event.
     kids: Search for children's events, puppet theater and family fairs.
   de:
-    text:
-    price:
-    kids:
+    text: 'Der Veranstaltungskalender für die Kulturszene im Großraum San José (GAM): Musik, Ausstellungen, Theater, Tanz,
+      Nachtleben, Literatur, Film und mehr.'
+    price: Kostenlos; Preise stehen bei den Veranstaltungen.
+    kids: Nach Kinderveranstaltungen, Puppentheater und Familienmessen suchen.
   note: Veranstaltungskalender, kein Ort
 - id: cahuita-parque-nacional-cahuita
   name: Cahuita & Parque Nacional Cahuita
@@ -3089,9 +3184,12 @@
     kids: 'Very kid-friendly: the trail is flat and you''re almost guaranteed to see animals. Playa Blanca near the entrance
       has calm water for paddling.'
   de:
-    text:
-    price:
-    kids:
+    text: Ein entspanntes afro-karibisches Dorf mit einem Küstennationalpark direkt am Ortsrand. Hauptattraktion ist der rund
+      8 km lange Weg am Strand entlang von Cahuita bis Punta Cahuita und weiter nach Puerto Vargas, wo man häufig Faultiere,
+      Brüllaffen, Waschbären und Nasenbären sieht.
+    price: Eintritt gegen Spende (empfohlen ca. 4–5 €) oder ca. 5 € in Puerto Vargas.
+    kids: 'Sehr kinderfreundlich: Der Weg ist flach, und Tiere sieht man fast garantiert. Am Playa Blanca beim Eingang ist
+      das Wasser ruhig zum Planschen.'
   note:
 - id: puerto-viejo-de-talamanca
   name: Puerto Viejo de Talamanca
@@ -3128,9 +3226,11 @@
     kids: Ideal as a base because everything is close and services are good. The beaches right in town are not great for small
       kids.
   de:
-    text:
+    text: Der lebhafteste Ort an der südlichen Karibikküste, eine Mischung aus afro-karibischen, Bribri- und internationalen
+      Einflüssen. Reggae, Surfkultur, viele Restaurants und Cafés und ein aktives Nachtleben.
     price:
-    kids:
+    kids: Ideal als Basis, weil alles nah ist und es gute Infrastruktur gibt. Die Strände direkt im Ort sind für kleine Kinder
+      nicht ideal.
   note: Gut als Basis
 - id: punta-uva
   name: Punta Uva
@@ -3165,9 +3265,11 @@
     price:
     kids: 'The best beach for small kids in the area: calm, shallow water and plenty of shade.'
   de:
-    text:
+    text: 'Oft als schönster Strand der Karibikküste bezeichnet: eine palmengesäumte Bucht mit türkisfarbenem Wasser, geschützt
+      durch ein Riff und eine Felsspitze. Unter den Bäumen gibt es natürlichen Schatten, und man kann Kajaks leihen. Extra-Tipp:
+      Rice and Beans im Restaurant „Selvin“!'
     price:
-    kids:
+    kids: 'Der beste Strand für kleine Kinder in der Gegend: ruhiges, flaches Wasser und viel Schatten.'
   note: 'Tipp: Selvin'
 - id: jaguar-rescue-center
   name: Jaguar Rescue Center
@@ -3201,9 +3303,10 @@
     price: Approx. €21 per adult; kids under 10 free.
     kids: 'Top pick for kids: the sloths are a guaranteed highlight. Book ahead, as tours fill up.'
   de:
-    text:
-    price:
-    kids:
+    text: Eine Auffang- und Rehabilitationsstation für verletzte und verwaiste Tiere, darunter Faultiere, Affen, Wildkatzen,
+      Ameisenbären, Eulen und Schlangen. Führungen Montag bis Samstag, sonntags geschlossen.
+    price: Ca. 21 € pro Erwachsenem; Kinder unter 10 gratis.
+    kids: 'Top für Kinder: Die Faultiere sind ein sicheres Highlight. Vorher buchen, die Touren sind schnell voll.'
   note: Unter 10 gratis
 - id: refugio-gandoca-manzanillo
   name: Refugio Gandoca-Manzanillo
@@ -3240,9 +3343,11 @@
     kids: The first part of the trail and Manzanillo beach work well with kids. Further on the trail gets hillier and muddier,
       so a carrier is a must.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Wildtierschutzgebiet am Ende der Küstenstraße nahe der Grenze zu Panama, mit Regenwald, Mangroven, Korallenriffen
+      und ruhigen Stränden.
+    price: Kostenlos (Spende willkommen); Führungen und Schnorcheln kosten extra.
+    kids: Der erste Teil des Weges und der Strand von Manzanillo gehen gut mit Kindern. Weiter hinten wird es hügeliger und
+      matschiger, dann braucht man unbedingt eine Trage.
   note:
 - id: ara-manzanillo
   name: Ara Manzanillo
@@ -3275,9 +3380,10 @@
     price: Approx. €17 per adult; free under 12. Book ahead.
     kids: Big, loud, colorful birds up close are a hit with small kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Projekt, das Große Soldatenaras züchtet und wieder auswildert. Bei den Touren sieht man frühmorgens oder am
+      späten Nachmittag die frei fliegenden Aras an die Futterstellen kommen.
+    price: Ca. 17 € pro Erwachsenem; unter 12 Jahren frei. Vorher buchen.
+    kids: Große, laute, bunte Vögel aus der Nähe begeistern kleine Kinder.
   note: Unter 12 gratis
 - id: tortuguero
   name: Tortuguero
@@ -3315,9 +3421,12 @@
     kids: 'The boat rides are a real adventure, and many lodges have pools. Some activities have age limits, though: kayak
       tours, for example, often have a minimum age of 9.'
   de:
-    text:
-    price:
-    kids:
+    text: Ein abgelegenes Dorf im Norden, nur per Boot oder Kleinflugzeug erreichbar, umgeben von einem Labyrinth aus Kanälen
+      und Regenwald. Bei geführten Bootstouren sieht man Kaimane, Affen, Faultiere, Fischotter und viele Vögel. Tortuguero
+      ist berühmt für die Eiablage der Meeresschildkröten.
+    price: Parkeintritt ca. 13 €; meist als 2–3-tägiges Lodge-Paket mit Transfer, Bootstouren und Mahlzeiten gebucht.
+    kids: 'Die Bootsfahrten sind ein echtes Abenteuer, und viele Lodges haben Pools. Manche Aktivitäten haben aber ein Mindestalter:
+      Kajaktouren oft erst ab 9 Jahren.'
   note: Meist als Paket mit Übernachtung
 - id: refugio-bahia-junquillal
   name: Refugio Bahía Junquillal
@@ -3351,9 +3460,10 @@
     price: Approx. €12 per adult for a day visit.
     kids: 'Very kid-friendly: calm water, shady trees and often monkeys and iguanas nearby.'
   de:
-    text:
-    price:
-    kids:
+    text: Eine kleine, geschützte Bucht mit ruhigem, klarem Wasser und Trockenwald direkt hinter dem Strand. Bei Tico-Familien
+      zum Campen beliebt.
+    price: Ca. 12 € pro Erwachsenem für einen Tagesbesuch.
+    kids: 'Sehr kinderfreundlich: ruhiges Wasser, schattige Bäume und oft Affen und Leguane in der Nähe.'
   note:
 - id: playa-conchal
   name: Playa Conchal
@@ -3387,9 +3497,10 @@
     price:
     kids: 'One of the best beaches for kids in Guanacaste: calm, clear water.'
   de:
-    text:
+    text: Ein Strand aus zerriebenen Muscheln statt Sand, mit türkisfarbenem, oft ruhigem und klarem Wasser – toll zum Schnorcheln.
+      Zugang über Playa Brasilito.
     price:
-    kids:
+    kids: 'Einer der besten Kinderstrände in Guanacaste: ruhiges, klares Wasser.'
   note:
 - id: playa-hermosa-playa-panama
   name: Playa Hermosa & Playa Panamá
@@ -3422,9 +3533,10 @@
     price:
     kids: Very family-friendly with calm water; ideal for small kids.
   de:
-    text:
+    text: Zwei Buchten am Golf von Papagayo mit ruhigen, sanften Wellen und Trockenwald ringsum. Ruhiger als das nahe Playas
+      del Coco, mit traumhaften Sonnenuntergängen.
     price:
-    kids:
+    kids: Sehr familienfreundlich mit ruhigem Wasser; ideal für kleine Kinder.
   note:
 - id: tamarindo
   name: Tamarindo
@@ -3461,9 +3573,10 @@
     price:
     kids: Practical, with lots of infrastructure and beginner waves for older kids.
   de:
-    text:
+    text: Der belebteste Strandort in Guanacaste mit vielen Hotels, Restaurants, Nachtleben und Surfschulen. Bootstouren führen
+      in die Flussmündung zu Krokodilen und Vögeln.
     price:
-    kids:
+    kids: Praktisch, mit viel Infrastruktur und Anfängerwellen für ältere Kinder.
   note:
 - id: playa-flamingo-playa-potrero
   name: Playa Flamingo & Playa Potrero
@@ -3496,9 +3609,10 @@
     price:
     kids: Both are generally calm and good for kids.
   de:
-    text:
+    text: Flamingo ist ein schöner weißer Sandstrand mit klarem Wasser und gehobenem Flair. Das benachbarte Potrero ist ruhiger,
+      mit ruhigem Wasser und lokalem Flair.
     price:
-    kids:
+    kids: Beide sind meist ruhig und gut für Kinder.
   note:
 - id: santa-teresa
   name: Santa Teresa
@@ -3533,9 +3647,11 @@
     kids: Good for families who like a relaxed vibe; there are surf schools for older kids. The waves and currents are strong,
       though, so swimming with small children is only safe in tide pools.
   de:
-    text:
+    text: Ein angesagter Surf- und Yogaort mit langen Sandstränden, stylischen Restaurants und Cafés und internationalem Publikum.
+      Die Sonnenuntergänge gehören zu den schönsten im Land.
     price:
-    kids:
+    kids: Gut für Familien, die es entspannt mögen; Surfschulen für ältere Kinder. Wellen und Strömungen sind aber stark,
+      mit kleinen Kindern kann man nur in den Gezeitenbecken sicher baden.
   note: Starke Strömung
 - id: montezuma
   name: Montezuma
@@ -3572,9 +3688,11 @@
     price:
     kids: Nice for families.
   de:
-    text:
+    text: Ein kleines Bohème-Dorf mit Hippie-Flair, Dschungel bis an den Strand und einem bekannten Wasserfall, zu dem eine
+      kurze Wanderung am Fluss entlang führt. In der Nähe liegt das Naturreservat Cabo Blanco, Costa Ricas erstes Schutzgebiet.
+      Bootsausflüge gehen zur Isla Tortuga.
     price:
-    kids:
+    kids: Schön für Familien.
   note:
 - id: samara
   name: Sámara
@@ -3609,9 +3727,11 @@
     kids: 'One of the most kid-friendly beaches in the country: shallow, calm water and an easygoing atmosphere. Playa Carrillo,
       just next door, is a palm-lined dream beach that''s also calm.'
   de:
-    text:
+    text: Ein freundlicher Strandort mit einer weiten, durch ein Riff geschützten Bucht, deshalb ist das Wasser meist ruhig.
+      Kleine Restaurants direkt am Sand, Surfschulen für Anfänger und Kajaktouren zur Isla Chora.
     price:
-    kids:
+    kids: 'Einer der kinderfreundlichsten Strände des Landes: flaches, ruhiges Wasser und entspannte Atmosphäre. Playa Carrillo
+      gleich nebenan ist ein palmengesäumter Traumstrand und ebenfalls ruhig.'
   note:
 - id: playa-ostional
   name: Playa Ostional
@@ -3646,9 +3766,12 @@
       €43–69.
     kids: An incredible experience for kids if you're lucky with the timing. Check arribada dates with the local guide association.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Schutzgebiet, berühmt für die „Arribadas“, bei denen Tausende Oliv-Bastardschildkröten gleichzeitig an Land
+      kommen, um ihre Eier abzulegen. Das passiert mehrmals im Jahr, meist in der Regenzeit und oft um Neumond. Besuch nur
+      mit lokalen Guides.
+    price: Ca. 9 € pro Person inklusive Pflicht-Guide; organisierte Ausflüge ab Tamarindo oder Playas del Coco ca. 43–69 €.
+    kids: Ein unglaubliches Erlebnis für Kinder, wenn man mit dem Timing Glück hat. Die Arribada-Termine bei der lokalen Guide-Vereinigung
+      erfragen.
   note: Nur mit Guide; Arribada-Termine
 - id: playa-mantas
   name: Playa Mantas
@@ -3682,9 +3805,10 @@
     price:
     kids: 'Very kid-friendly: calm water and close to San José, so perfect for a day trip. Arrive early on weekends.'
   de:
-    text:
+    text: Eine ruhige, geschützte Bucht zwischen Felsen und Wald neben dem Resort Punta Leona, mit Playa Blanca gleich nebenan.
     price:
-    kids:
+    kids: 'Sehr kinderfreundlich: ruhiges Wasser und nah an San José, also perfekt für einen Tagesausflug. Am Wochenende früh
+      kommen.'
   note:
 - id: parque-nacional-carara
   name: Parque Nacional Carara
@@ -3718,9 +3842,10 @@
     price: Approx. €10 per adult, €5 for kids (incl. tax); book online via SINAC.
     kids: Easy stop on the way to Jacó or Manuel Antonio; the short loop is stroller-friendly.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Übergangswald zwischen trockenen und feuchten Regionen, vor allem bekannt für seine Hellroten Aras. Direkt am
+      Eingang gibt es einen kurzen, barrierearmen Rundweg. Die Krokodilbrücke über den Río Tárcoles ist ganz in der Nähe.
+    price: Ca. 10 € pro Erwachsenem, 5 € für Kinder (inkl. Steuer); online über SINAC buchen.
+    kids: Einfacher Stopp auf dem Weg nach Jacó oder Manuel Antonio; der kurze Rundweg ist kinderwagentauglich.
   note:
 - id: jaco
   name: Jacó
@@ -3757,9 +3882,11 @@
     kids: Practical thanks to good infrastructure. But the waves and currents are often strong, and the town is party-heavy.
       For families, quieter Playa Herradura just north is better.
   de:
-    text:
+    text: 'Der nächstgelegene Strandort von San José: ein langer, dunkler Sandstrand mit Surfschulen, vielen Restaurants und
+      lebhaftem (manchmal wildem) Nachtleben.'
     price:
-    kids:
+    kids: Praktisch dank guter Infrastruktur. Wellen und Strömungen sind aber oft stark, und der Ort ist sehr partylastig.
+      Für Familien ist das ruhigere Playa Herradura gleich nördlich besser.
   note: Playa Herradura ruhiger
 - id: manuel-antonio
   name: Manuel Antonio
@@ -3798,9 +3925,11 @@
     kids: 'One of the best family destinations in the country: easy trails, lots of animals and calm swimming beaches inside
       the park.'
   de:
-    text:
-    price:
-    kids:
+    text: 'Costa Ricas meistbesuchter Nationalpark: Regenwald, der bis an weiße Sandstrände reicht, mit Faultieren, Kapuziner-
+      und Totenkopfaffen, Leguanen und Waschbären. Tickets vorab online über SINAC buchen. Geöffnet 7–16 Uhr, dienstags geschlossen.
+      Ein Guide mit Fernrohr hilft sehr beim Tiere-Entdecken.'
+    price: Ca. 15,50 € pro Erwachsenem, ca. 5 € für Kinder von 2–12; unter 2 Jahren frei.
+    kids: 'Eines der besten Familienziele im Land: leichte Wege, viele Tiere und ruhige Badestrände im Park.'
   note: ca. 15,50 € (18,08 $), Kinder 2–12 ca. 5 €; 3 Std – Grenzfall Tagesausflug
 - id: corcovado
   name: Corcovado
@@ -3834,9 +3963,10 @@
     price: Day tour approx. €120–140 per adult.
     kids: 'Possible with small children, but demanding: very early starts, long boat rides and hot, humid hikes.'
   de:
-    text:
-    price:
-    kids:
+    text: 'Einer der artenreichsten Orte der Erde: abgelegener Primärregenwald mit Tapiren, allen vier Affenarten Costa Ricas,
+      Hellroten Aras und manchmal sogar Großkatzen. Der Park darf nur mit autorisiertem Guide betreten werden.'
+    price: Tagestour ca. 120–140 € pro Erwachsenem.
+    kids: 'Mit kleinen Kindern möglich, aber anstrengend: sehr frühe Starts, lange Bootsfahrten und heiße, feuchte Wanderungen.'
   note: Nur mit Guide
 - id: marino-ballena-uvita
   name: Marino Ballena & Uvita
@@ -3871,9 +4001,10 @@
     price: Park entry approx. €5 for everyone over 11; card only. Whale-watching tours cost extra.
     kids: 'Great for kids: wide beaches, calm water at low tide and a good chance of seeing whales.'
   de:
-    text:
-    price:
-    kids:
+    text: Berühmt für den „Walschwanz“, eine Sandbank in Form einer Walflosse, über die man bei Ebbe laufen kann. Buckelwale
+      kommen von Juli bis Oktober und Dezember bis April. Walbeobachtungstouren starten in Uvita.
+    price: Parkeintritt ca. 5 € für alle über 11; nur mit Karte. Walbeobachtung kostet extra.
+    kids: 'Toll für Kinder: weite Strände, ruhiges Wasser bei Ebbe und gute Chancen auf Wale.'
   note: Wale Jul–Okt, Dez–Apr
 - id: drake-bay
   name: Drake Bay
@@ -3909,9 +4040,11 @@
     price:
     kids: The mangrove boat ride alone is an adventure. Better for families who like rustic lodges and early mornings.
   de:
-    text:
+    text: Eine abgelegene Bucht auf der Osa-Halbinsel, erreichbar per Boot durch die Mangroven von Sierpe. Ausgangspunkt für
+      Corcovado-Touren und Schnorchelausflüge zur Isla del Caño mit tollen Riffen und oft Delfinen unterwegs.
     price:
-    kids:
+    kids: Allein die Bootsfahrt durch die Mangroven ist ein Abenteuer. Eher für Familien, die einfache Lodges und frühes Aufstehen
+      mögen.
   note: Bootstransfer kostet extra
 - id: cerro-de-la-muerte
   name: Cerro de la Muerte
@@ -3944,9 +4077,11 @@
     kids: 'Fun as a stop on the way south: cold air, fog and moorland are an experience. Bring warm clothes; temperatures
       can be just a few degrees above zero.'
   de:
-    text:
+    text: Der höchste Abschnitt der Panamericana mit über 3.000 m. Hier oben wird die Landschaft zu einem Hochmoor, oft in
+      Nebel gehüllt. An klaren Morgen sieht man Pazifik und Karibik.
     price:
-    kids:
+    kids: 'Spannend als Stopp auf dem Weg nach Süden: kalte Luft, Nebel und Hochmoor sind ein Erlebnis. Warme Kleidung mitnehmen,
+      es kann nur wenige Grad über null haben.'
   note: Warme Kleidung
 - id: parque-nacional-los-quetzales
   name: Parque Nacional Los Quetzales
@@ -3982,9 +4117,11 @@
     price: Approx. €9 per adult and €4 per child.
     kids: 'Good for families: short trails in cool air, easy access and clean facilities.'
   de:
-    text:
-    price:
-    kids:
+    text: Ein Nebelwald-Nationalpark in der Talamanca-Kordillere, benannt nach dem Quetzal. Der Eingang liegt direkt an der
+      asphaltierten Ruta 2, also kein Allrad nötig, und es gibt einen großen kostenlosen Parkplatz und Toiletten. Tickets
+      nur online über SINAC.
+    price: Ca. 9 € pro Erwachsenem und 4 € pro Kind.
+    kids: 'Gut für Familien: kurze Wege in kühler Luft, einfacher Zugang und saubere Einrichtungen.'
   note:
 - id: san-gerardo-de-dota
   name: San Gerardo de Dota
@@ -4020,9 +4157,10 @@
     price: Free to visit the village; guided quetzal tours and lodges cost extra.
     kids: Very good for families. Nights are cold, so pick a lodge with heating or a fireplace.
   de:
-    text:
-    price:
-    kids:
+    text: Ein kleines Tal am Río Savegre auf rund 2.100 m, einer der besten Orte in Mittelamerika, um den Quetzal zu sehen.
+      An den Futterstellen der Lodges sieht man viele Kolibriarten.
+    price: Das Dorf ist kostenlos; geführte Quetzal-Touren und Lodges kosten extra.
+    kids: Sehr gut für Familien. Die Nächte sind kalt, also eine Lodge mit Heizung oder Kamin wählen.
   note:
 - id: parque-nacional-tapanti
   name: Parque Nacional Tapantí
@@ -4058,9 +4196,11 @@
     kids: Short, mostly easy trails along the river; you can see the waterfall from a viewpoint. It's easy to combine with
       the Orosí Valley (colonial church, hot springs, the Ujarrás ruins).
   de:
-    text:
-    price:
-    kids:
+    text: 'Einer der regenreichsten Orte Costa Ricas: üppiger Nebel- und Regenwald mit Flüssen, Wasserfällen und über 400
+      Vogelarten. Tickets nur online mit Reservierung.'
+    price: Ca. 9 € pro Erwachsenem, 4 € für Kinder von 2–12; unter 2 Jahren frei.
+    kids: Kurze, meist leichte Wege am Fluss; den Wasserfall sieht man vom Aussichtspunkt. Gut kombinierbar mit dem Orosí-Tal
+      (Kolonialkirche, heiße Quellen, Ruinen von Ujarrás).
   note:
 - id: bagaces-llanos-de-cortes
   name: Bagaces (Llanos de Cortés)
@@ -4097,9 +4237,12 @@
     kids: 'Llanos de Cortés is excellent for kids: only a 5–10 minute walk down about 60–70 steps, plus a small sandy beach.
       The Palo Verde boat tour is also very family-friendly.'
   de:
-    text:
-    price:
-    kids:
+    text: 'Ein ruhiger Ort und gute Basis für Ausflüge in der Nähe. Das Beste ist der Wasserfall Llanos de Cortés, etwa 12
+      m hoch, mit warmem Becken an seinem Fuß. Ebenfalls in der Nähe: Bootstouren durch die Feuchtgebiete des Nationalparks
+      Palo Verde (Krokodile, Vögel) und die heißen Quellen am Vulkan Miravalles.'
+    price: 'Llanos de Cortés: ca. 6 € für Erwachsene, 3,50 € für 7–12 Jahre, unter 7 frei.'
+    kids: 'Llanos de Cortés ist hervorragend für Kinder: nur 5–10 Minuten Weg über etwa 60–70 Stufen, dazu ein kleiner Sandstrand.
+      Auch die Bootstour in Palo Verde ist sehr familienfreundlich.'
   note:
 - id: laguna-de-arenal
   name: Laguna de Arenal
@@ -4134,9 +4277,11 @@
     kids: 'Relaxed road trip with kids. Tip: the "jeep-boat-jeep" transfer between La Fortuna and Monteverde crosses the lake
       by boat.'
   de:
-    text:
+    text: Costa Ricas größter See, umgeben von grünen Hügeln, mit dem Vulkan Arenal am Ostende. Die Panoramastraße um den
+      See führt an Dörfern, Cafés und Aussichtspunkten vorbei; das Westende ist ein Top-Spot für Wind- und Kitesurfen.
     price:
-    kids:
+    kids: 'Entspannter Roadtrip mit Kindern. Tipp: Der „Jeep-Boot-Jeep“-Transfer zwischen La Fortuna und Monteverde überquert
+      den See per Boot.'
   note:
 - id: la-fortuna
   name: La Fortuna
@@ -4176,9 +4321,12 @@
     price:
     kids: 'Very family-friendly: many hot springs have kids'' pools and waterslides, and the hanging bridges are a highlight.'
   de:
-    text:
+    text: 'Der lebhafte Touristenort am Fuß des Vulkans Arenal. Highlights sind heiße Quellen, Hängebrücken, leichte Wege
+      über alte Lavafelder im Nationalpark und der 70 m hohe Wasserfall La Fortuna mit 530 Stufen hinunter zu einem Badebecken.
+      Besonderer Tipp: Tabacón Thermal Resort – Tagespass für die berühmtesten heißen Quellen Costa Ricas, rund 99 € pro Erwachsenem,
+      vorher reservieren!'
     price:
-    kids:
+    kids: 'Sehr familienfreundlich: Viele heiße Quellen haben Kinderbecken und Rutschen, und die Hängebrücken sind ein Highlight.'
   note: 'Wasserfall: 530 Stufen'
 - id: tabacon-thermal-resort-tagespass
   name: Tabacón Thermal Resort (Tagespass)
@@ -4213,9 +4361,10 @@
     price: Day pass approx. €99 per adult, approx. €47 for kids; with a meal approx. €158 / €77; under 6 free.
     kids: 'Very kid-friendly: warm, shallow pools and lots to explore.'
   de:
-    text:
-    price:
-    kids:
+    text: 'Die berühmtesten heißen Quellen Costa Ricas: ein natürlich warmer Fluss, der durch üppige Gärten am Fuß des Arenal
+      fließt, mit vielen Becken und Wasserfällen. Der Tagespass gilt für Becken und Gärten; vorher reservieren.'
+    price: Tagespass ca. 99 € pro Erwachsenem, ca. 47 € für Kinder; mit Essen ca. 158 € / 77 €; unter 6 Jahren frei.
+    kids: 'Sehr kinderfreundlich: warme, flache Becken und viel zu entdecken.'
   note:
 - id: monteverde
   name: Monteverde
@@ -4251,9 +4400,11 @@
     kids: 'Great for families: the Hummingbird Café at the reserve entrance, guided night walks, the butterfly garden and
       the frog pond are all perfect for small kids. Ziplines have minimum ages.'
   de:
-    text:
-    price:
-    kids:
+    text: Eine kühle, neblige Nebelwaldregion auf rund 1.400 m mit mehreren Reservaten, Hängebrücken, Ziplines, Nachtwanderungen
+      sowie Kaffee- und Schokoladentouren.
+    price: Reservat ca. 22 € pro Erwachsenem, 11 € für Kinder von 6–12.
+    kids: 'Toll für Familien: Das Kolibri-Café am Reservatseingang, geführte Nachtwanderungen, der Schmetterlingsgarten und
+      der Froschteich sind perfekt für kleine Kinder. Ziplines haben ein Mindestalter.'
   note: ca. 22 € (26 $), Kinder 6–12 ca. 11 €
 - id: rio-celeste-volcan-tenorio
   name: Río Celeste & Volcán Tenorio
@@ -4290,9 +4441,11 @@
     kids: No strollers allowed and the trail is often muddy. The free swimming spot by the bridge outside the park is great
       for kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein himmelblauer Fluss mit Wasserfall im Regenwald, erreichbar über einen 7 km langen Weg (hin und zurück). Tickets
+      über SINAC buchen.
+    price: Ca. 12 € pro Erwachsenem, 5 € für Kinder (inkl. Steuer).
+    kids: Kinderwagen sind nicht erlaubt und der Weg ist oft matschig. Die kostenlose Badestelle an der Brücke außerhalb des
+      Parks ist toll für Kinder.
   note: Keine Kinderwagen
 - id: refugio-cano-negro
   name: Refugio Caño Negro
@@ -4326,9 +4479,10 @@
     price: Day tours from La Fortuna approx. €80–85 per adult.
     kids: Lots of wildlife without walking, but it's a long day.
   de:
-    text:
-    price:
-    kids:
+    text: Ein weites Feuchtgebiet nahe der Grenze zu Nicaragua, das man per Boot erkundet. Am Río Frío sieht man Vögel, Affen,
+      Faultiere und Kaimane.
+    price: Tagestouren ab La Fortuna ca. 80–85 € pro Erwachsenem.
+    kids: Viele Tiere, ohne laufen zu müssen, aber ein langer Tag.
   note:
 - id: parque-nacional-rincon-de-la-vieja
   name: Parque Nacional Rincón de la Vieja
@@ -4362,7 +4516,8 @@
     price: Approx. €15 per adult, €5 for kids aged 2–12; card only.
     kids: Bubbling mud is a huge hit with kids.
   de:
-    text:
-    price:
-    kids:
+    text: Ein Vulkanpark mit blubbernden Schlammtöpfen und dampfenden Fumarolen entlang eines leichten 3,5-km-Rundwegs. Meist
+      montags geschlossen – vorher prüfen.
+    price: Ca. 15 € pro Erwachsenem, 5 € für Kinder von 2–12; nur mit Karte.
+    kids: Blubbernder Schlamm ist bei Kindern ein Riesenhit.
   note:

@@ -45,7 +45,7 @@ de: {
   l_beach: "Strand", l_volcano: "Vulkan", l_mountains: "Berge", l_waterfall: "Wasserfall", l_forest: "Regen- & Nebelwald", l_lake_river: "See & Fluss", l_park: "Park & Garten", l_city: "Stadt",
   a_hiking: "Wandern", a_swimming: "Baden & Schwimmen", a_wildlife: "Tiere beobachten", a_hot_springs: "Heiße Quellen", a_boat: "Bootstour", a_snorkel_surf: "Schnorcheln & Surfen", a_culture: "Kultur & Museen", a_play: "Spielen & Toben",
   days: ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"], days_long: ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
-  open_maps: "In Google Maps öffnen", tip_badge: "Vanessas Tipp", en_only: "Die Ortsbeschreibungen sind vorerst noch auf Englisch – die deutsche Übersetzung folgt.",
+  open_maps: "In Google Maps öffnen", tip_badge: "Vanessas Tipp", en_only: "Einige Beschreibungen gibt es nur auf Englisch.",
   daytrip_intro: "Sag mir kurz, was ihr vorhabt – ich stelle einen Tag mit Hauptziel, Mittagessen und einem zweiten Stopp zusammen. Der Startpunkt aus Frage 1 wird übernommen.",
   dt_day: "An welchem Tag?", dt_who: "Wer ist dabei?", dt_time: "Wie viel Zeit habt ihr?",
   dt_half: "Halber Tag in der Stadt", dt_full90: "Ganzer Tag, bis 1,5 Std. Fahrt", dt_full150: "Ganzer Tag, bis 2,5 Std. Fahrt",
