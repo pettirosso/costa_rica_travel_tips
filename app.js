@@ -158,10 +158,17 @@ function renderStart() {
     sub += `<div class="fg"><h4>${t("f_land")}</h4>${chips("land", LANDS, v => t("l_" + v), S.land)}</div>`;
     sub += `<div class="fg"><h4>${t("f_act")}</h4>${chips("act", ACTS, v => t("a_" + v), S.act)}</div>`;
   }
+  if (S.cats.includes("explore") || S.cats.includes("tours"))
+    sub += `<div class="fg"><h4>${t("f_effort")}</h4>${chips("effort", ["easy", "moderate", "hard"], v => t("e_" + v), S.effort)}</div>`;
+  if (["explore", "tours", "shopping"].some(c => S.cats.includes(c)))
+    sub += `<div class="fg"><h4>${t("f_budget_entry")}</h4>${chips("bEntry", [0, 1, 2, 3], v => t("p_entry")[v], S.bEntry)}</div>`;
   if (["food", "cafe", "nightlife"].some(c => S.cats.includes(c)))
     sub += `<div class="fg"><h4>${t("f_budget_food")}</h4>${chips("bFood", [1, 2, 3, 4], v => t("p_food")[v], S.bFood)}</div>`;
   $("#cat-sub").innerHTML = sub ? `<p class="hint sub-hint">${t("sub_hint")}</p>` + sub : "";
   $("#cat-sub").hidden = !sub;
+  $("#extra-opts").innerHTML = `<div class="fg"><h4>${t("f_day")}</h4>${chips("day", ["", ...DAYS], v => v ? t("days")[dayIdx(v)] : t("f_anyday"), [S.day])}</div>
+    <div class="fg row"><label class="tog"><input type="checkbox" data-tog="rain" ${S.rain ? "checked" : ""}> ${t("f_rain")}</label>
+    <label class="tog"><input type="checkbox" data-tog="tips" ${S.tips ? "checked" : ""}> ${t("f_tips")}</label></div>`;
   $("#kids-opts").innerHTML = opt("kids", "1", t("k_kids"), t("k_kids_d"), S.kids) + opt("kids", "0", t("k_adults"), t("k_adults_d"), !S.kids);
   $("#addr-box").hidden = S.start !== "addr";
   $("#addr-input").placeholder = t("addr_ph");
@@ -450,7 +457,8 @@ document.addEventListener("click", e => {
   }
   if (b.dataset.cat) {
     toggle(S.cats, b.dataset.cat);
-    if (!S.cats.includes("explore") && !S.cats.includes("tours")) { S.land = []; S.act = []; }
+    if (!S.cats.includes("explore") && !S.cats.includes("tours")) { S.land = []; S.act = []; S.effort = []; }
+    if (!["explore", "tours", "shopping"].some(c => S.cats.includes(c))) S.bEntry = [];
     if (!["food", "cafe", "nightlife"].some(c => S.cats.includes(c))) S.bFood = [];
     renderStart(); saveHash(); return;
   }
@@ -469,7 +477,7 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("change", e => {
   const tg = e.target.dataset.tog; if (!tg) return;
-  S[tg] = e.target.checked; renderResults(); saveHash();
+  S[tg] = e.target.checked; S.view === "start" ? renderStart() : renderResults(); saveHash();
 });
 document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "addr-input") searchAddr(); });
 

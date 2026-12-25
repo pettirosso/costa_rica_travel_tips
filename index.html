@@ -7,6 +7,7 @@
 <title>Costa Rica Travel Tips</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦥</text></svg>">
 <link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="preload" href="vendor/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,11 +25,21 @@
   <!-- START -->
   <section id="view-start" class="view">
     <div class="hero">
+      <svg class="hero-art" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+        <circle cx="318" cy="48" r="26" fill="#F6B93B"/>
+        <path d="M0 78 Q50 66 100 78 T200 78 T300 78 T400 78 V120 H0Z" fill="#7FD3D0"/>
+        <path d="M0 90 Q50 80 100 90 T200 90 T300 90 T400 90 V120 H0Z" fill="#0E9AA7"/>
+        <path d="M0 104 Q50 96 100 104 T200 104 T300 104 T400 104 V120 H0Z" fill="#0B4F6C"/>
+        <g fill="#1F6B45"><path d="M62 92 C64 70 66 52 72 36 L76 37 C71 54 69 72 68 92Z"/>
+        <path d="M74 36 C60 28 44 30 34 40 C48 34 60 36 72 40Z"/><path d="M74 36 C68 22 54 16 42 18 C56 22 66 28 72 38Z"/>
+        <path d="M74 36 C86 24 102 22 114 28 C100 28 88 32 76 40Z"/><path d="M74 36 C90 34 104 40 110 52 C98 44 88 40 76 40Z"/>
+        <path d="M74 36 C78 22 90 14 100 14 C90 20 82 28 76 38Z"/></g>
+      </svg>
       <h1 data-t="title"></h1>
       <p data-t="welcome"></p>
     </div>
 
-    <div class="q">
+    <div class="q p1">
       <h2><span class="num">1</span> <span data-t="q1"></span></h2>
       <div class="opts" id="start-opts"></div>
       <div id="addr-box" class="addr" hidden>
@@ -41,7 +52,7 @@
       <div class="opts" id="dist-opts"></div>
     </div>
 
-    <div class="q">
+    <div class="q p2">
       <h2><span class="num">2</span> <span data-t="q2"></span></h2>
       <p class="hint" data-t="multi"></p>
       <div class="tiles" id="cat-tiles"></div>
@@ -49,9 +60,15 @@
       <button class="tile wide special" data-go="daytrip"><span class="ic">✨</span><b data-t="daytrip"></b><small data-t="daytrip_d"></small></button>
     </div>
 
-    <div class="q">
+    <div class="q p3">
       <h2><span class="num">3</span> <span data-t="q3"></span></h2>
       <div class="opts" id="kids-opts"></div>
+    </div>
+
+    <div class="q p4">
+      <h2><span class="num">4</span> <span data-t="q4"></span></h2>
+      <p class="hint" data-t="q4_hint"></p>
+      <div id="extra-opts"></div>
     </div>
 
     <button class="btn big" id="go-results" data-t="show"></button>
