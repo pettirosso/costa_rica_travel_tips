@@ -107,3 +107,8 @@ h1{color:var(--teal-d)}
 #practical li{margin:6px 0}
 .foot{text-align:center;color:var(--muted);font-size:13px;padding:20px 16px 30px}
 @media (max-width:560px){.opts{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.tile{min-height:120px}.brand span{display:none}}
+
+.status.err{color:var(--warn);font-weight:600}
+.cat-sub{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--teal-l);border:1px solid #cfe3df}
+.cat-sub .fg:first-of-type{margin-top:4px}
+.sub-hint{margin:0 0 4px}

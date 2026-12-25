@@ -153,6 +153,15 @@ function renderStart() {
     .map(([v, k]) => opt("start", v, t(k), t(k + "_d"), S.start === v)).join("");
   $("#dist-opts").innerHTML = DIST_ORDER.map(v => opt("dist", v, t("d_" + v), t("d_" + v + "_d"), S.dist === v)).join("");
   $("#cat-tiles").innerHTML = CATS.map(([c, ic]) => `<button class="tile${S.cats.includes(c) ? " on" : ""}" data-cat="${c}"><span class="ic">${ic}</span><b>${t("c_" + c)}</b><small>${t("c_" + c + "_d")}</small></button>`).join("");
+  let sub = "";
+  if (S.cats.includes("explore") || S.cats.includes("tours")) {
+    sub += `<div class="fg"><h4>${t("f_land")}</h4>${chips("land", LANDS, v => t("l_" + v), S.land)}</div>`;
+    sub += `<div class="fg"><h4>${t("f_act")}</h4>${chips("act", ACTS, v => t("a_" + v), S.act)}</div>`;
+  }
+  if (["food", "cafe", "nightlife"].some(c => S.cats.includes(c)))
+    sub += `<div class="fg"><h4>${t("f_budget_food")}</h4>${chips("bFood", [1, 2, 3, 4], v => t("p_food")[v], S.bFood)}</div>`;
+  $("#cat-sub").innerHTML = sub ? `<p class="hint sub-hint">${t("sub_hint")}</p>` + sub : "";
+  $("#cat-sub").hidden = !sub;
   $("#kids-opts").innerHTML = opt("kids", "1", t("k_kids"), t("k_kids_d"), S.kids) + opt("kids", "0", t("k_adults"), t("k_adults_d"), !S.kids);
   $("#addr-box").hidden = S.start !== "addr";
   $("#addr-input").placeholder = t("addr_ph");
@@ -397,12 +406,17 @@ function applyLang() {
 }
 
 // ---------- start point ----------
+// Rough bounding box of Costa Rica (incl. coasts)
+function inCostaRica(p) { return p.lat >= 8.0 && p.lat <= 11.25 && p.lng >= -86.0 && p.lng <= -82.5; }
 function useGps() {
   const st = $("#start-status");
+  st.classList.remove("err");
   if (!navigator.geolocation) { st.textContent = t("gps_fail"); S.start = "home"; renderStart(); return; }
   st.textContent = t("gps_wait");
   navigator.geolocation.getCurrentPosition(pos => {
-    S.startPt = { lat: pos.coords.latitude, lng: pos.coords.longitude }; S.startLabel = t("start_gps"); st.textContent = t("gps_ok"); saveHash();
+    const pt = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+    if (!inCostaRica(pt)) { st.textContent = t("gps_outside"); st.classList.add("err"); S.start = "home"; S.startPt = { ...HOME }; renderStart(); saveHash(); return; }
+    st.classList.remove("err"); S.startPt = pt; S.startLabel = t("start_gps"); st.textContent = t("gps_ok"); saveHash();
   }, () => { st.textContent = t("gps_fail"); S.start = "home"; renderStart(); }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
 }
 async function searchAddr() {
@@ -434,12 +448,17 @@ document.addEventListener("click", e => {
     else if (g.startsWith("dt_")) { S.dt[g.slice(3)] = v; renderDtForm(); }
     return;
   }
-  if (b.dataset.cat) { toggle(S.cats, b.dataset.cat); renderStart(); saveHash(); return; }
+  if (b.dataset.cat) {
+    toggle(S.cats, b.dataset.cat);
+    if (!S.cats.includes("explore") && !S.cats.includes("tours")) { S.land = []; S.act = []; }
+    if (!["food", "cafe", "nightlife"].some(c => S.cats.includes(c))) S.bFood = [];
+    renderStart(); saveHash(); return;
+  }
   if (b.dataset.f) {
     const f = b.dataset.f; let v = b.dataset.v;
     if (f === "bFood" || f === "bEntry") v = +v;
     if (f === "dist") S.dist = v; else if (f === "sort") S.sort = v; else if (f === "day") S.day = v; else toggle(S[f], v);
-    renderResults(); saveHash(); return;
+    S.view === "start" ? renderStart() : renderResults(); saveHash(); return;
   }
   if (b.dataset.mode) { S.mode = b.dataset.mode; renderResults(); return; }
   if (b.id === "go-results") { show("results"); return; }
