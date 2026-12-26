@@ -282,7 +282,7 @@ function renderDtForm() {
   const row = (title, group, vals) => `<div class="q"><h3>${title}</h3><div class="opts">${vals.map(([v, l]) => opt(group, v, l, "", d[group.slice(3)] === v)).join("")}</div></div>`;
   let h = row(t("dt_day"), "dt_day", DAYS.map((k, i) => [k, t("days_long")[i]]));
   h += `<div class="q"><h3>${t("dt_who")}</h3><div class="opts">${opt("kids", "1", t("k_kids"), "", S.kids)}${opt("kids", "0", t("k_adults"), "", !S.kids)}</div></div>`;
-  h += row(t("dt_time"), "dt_time", [["half", t("dt_half")], ["full90", t("dt_full90")], ["full150", t("dt_full150")]]);
+  h += row(t("dt_time") + `</h3><p class="hint">${t("dt_time_hint")}</p><h3 hidden>`, "dt_time", [["half", t("dt_half")], ["full90", t("dt_full90")], ["full150", t("dt_full150")]]);
   h += row(t("dt_focus"), "dt_focus", ["wildlife", "volcano", "water", "culture", "any"].map(v => [v, t("fo_" + v)]));
   h += row(t("dt_effort"), "dt_effort", ["easy", "moderate", "hard"].map(v => [v, t("e_" + v)]));
   h += row(t("dt_start"), "dt_start", [["7", t("st_early")], ["9", t("st_normal")], ["11", t("st_late")]]);
@@ -304,8 +304,7 @@ function planDay() {
   const explore = PLACES.filter(p => p.categories.includes("explore") && p.lat != null && openOn(p, d.day) && kidsOk(p) && effOk(p));
   const anchors = explore.filter(p => {
     const m = legMin(sp, p);
-    const minM = { half: 0, full90: 20, full150: 45 }[d.time];
-    return m <= limit && m >= minM && FOCUS[d.focus](p) && p.visit_hours >= (d.time === "half" ? 1 : 1.5);
+    return m <= limit && FOCUS[d.focus](p) && p.visit_hours >= (d.time === "half" ? 1 : 1.5);
   });
   const a = pickWeighted(anchors);
   if (!a) return null;
